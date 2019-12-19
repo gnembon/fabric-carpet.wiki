@@ -1,1 +1,1 @@
-Welcome to the fabric-carpet wiki!
+Welcome to the carpet mod wiki!
