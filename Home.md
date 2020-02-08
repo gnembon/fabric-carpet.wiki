@@ -1,10 +1,10 @@
 Welcome to the carpet mod wiki!
 
-# What is Carpet Mod?
+# What is carpet mod?
 
 # Is it client only?
 
-# Why do you use carpets?
+# Why it is called 'carpet mod' and how it affects carpets?
 
-# How can I learn to use Carpet Mod?
+# How can I learn to use carpet mod?
 
