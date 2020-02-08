@@ -1,11 +1,8 @@
 This is the commands page explaining the commands in carpet mod. Here all commands are listed and their functions are described.
 
 # Commands
-## Camera Mode
-### Usage: /c
-Sets the player in Camera mode (Spectator)
 
-## General Carpet Command
+## General Carpet Settings Command (requires default OP privileges)
 ### Usage: /carpet
 Displays the current version of carpet mod and lists the categories in chat
 
@@ -27,12 +24,23 @@ Sets the default configuration for the specified carpet rule to the given value
 ### Usage: /carpet [rule] [value]
 Sets the specified carpet rule to the specified value. This will be restored to the default configuration for this world stored in carpet.conf
 
-## Distance
-### Usage: /distance from [coordinate] to [coordinate]
-Returns the Spherical, Cylindrical and Manhattan distance between the specified coordinates
 
-### Usage: /distance to [coordinate] from [coordinate]
-See "Usage: /distance from [coordinate] to [coordinate]"
+## Camera Mode
+### Usage: /c
+Sets the player in [C]amera mode (Spectator with night vision and conduit power)
+
+### Usage: /s
+Sets the player back in [S]urvival mode (taking back night vision and conduit power)
+
+## Distance
+### Usage: /distance from [coordinate] to [coordinate]?
+Returns the Spherical, Cylindrical and Manhattan distance between the specified coordinates. If `to` is not specified, uses current executor position
+
+### Usage: /distance from [coordinate]?
+Remembers starting coordinate for the player. If used without coordinates, current executor position is used.
+
+### Usage: /distance to[coordinate]?
+Prints distances to the target position assuming starting position remembered from `to` commmand. If used without coordinates, current executor position is used.
 
 ## Draw
 ### Usage: /draw sphere [center] [radius] [block]
