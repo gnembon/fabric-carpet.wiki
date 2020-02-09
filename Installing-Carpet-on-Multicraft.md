@@ -4,17 +4,13 @@ This information should be useful even if your host doesn't use Multicraft as th
 # Installing Carpet on Multicraft
 ***
 **Step 1: Download the Required Files**
-* **Vanilla Minecraft Server** - This is the vanilla Minecraft server. Download from: [minecraft.net/en-us/download/server](https://www.minecraft.net/en-us/download/server)
-The current server file downloads as "**server.jar**".
-
-![download vanilla mc](https://i.imgur.com/u3NxEOF.jpg)
 * **Fabric Loader** - This is the "modding toolchain" that we use to load the mod Carpet. Download from: [fabricmc.net/use](https://fabricmc.net) Click Server -> Download installer (Universal/.JAR).
 The current Fabric server downloads as "**fabric-installer-0.5.2.39**".
 
 ![fabric](https://i.imgur.com/jnSv8eL.jpg)
 * **Carpet** - This is the Carpet mod. Download from [github.com/gnembon/fabric-carpet/releases](https://github.com/gnembon/fabric-carpet/releases)
 Scroll down to the Assets and select the latest version of carpet for your MC version. The current MC version is 1.15.2 so i'm going to pick Carpet 1.3.9 because that's the newest version for 1.15.2.
-The current mod file name downloads as "**fabric-carpet-1.15.2-1.3.7+v200127.jar**".
+The current mod file name downloads as "**fabric-carpet-1.15.2-1.3.9+v200127.jar**".
 
 ![carpet](https://i.imgur.com/6hxPiw2.jpg)
 ***
@@ -47,7 +43,7 @@ The current mod file name downloads as "**fabric-carpet-1.15.2-1.3.7+v200127.jar
 ![uploading cabric](https://i.imgur.com/6irb8xg.jpg)
 ***
 **Step 5: Finishing Up & Testing**
-* Navigate to the "Console" page in Multicraft. Type "op your_mc_username" in the console and press Enter. You will need OP to access the carpet in game.
+* Navigate to the "Console" page in Multicraft. Type "op your_mc_username" in the console and press Enter. You will need OP (Operator) to access all the carpet functions in game.
 
 ![giving your self op](https://i.imgur.com/gbo8R8U.jpg)
 * Join the server and type /carpet to make sure carpet is running correctly. You can click the links in chat to explore the different things Carpet has to offer. If you change a setting and don't set the default you can just restart the server to reset the changes.
