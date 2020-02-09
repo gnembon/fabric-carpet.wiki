@@ -46,6 +46,6 @@ The current mod file name downloads as "**fabric-carpet-1.15.2-1.3.9+v200127.jar
 * Navigate to the "Console" page in Multicraft. Type "op your_mc_username" in the console and press Enter. You will need OP (Operator) to access all the carpet functions in game.
 
 ![giving your self op](https://i.imgur.com/gbo8R8U.jpg)
-* Join the server and type /carpet to make sure carpet is running correctly. You can click the links in chat to explore the different things Carpet has to offer. If you change a setting and don't set the default you can just restart the server to reset the changes.
+* Join the server and type /carpet to make sure carpet is running correctly. You can click the links in chat to explore the different things Carpet has to offer.
 
 ![checking carpet](https://i.imgur.com/mZSh25b.jpg)
