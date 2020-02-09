@@ -8,3 +8,5 @@ Welcome to the carpet mod wiki!
 
 # How can I learn to use carpet mod?
 
+# How to control fake players
+
