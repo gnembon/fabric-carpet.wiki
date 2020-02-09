@@ -5,11 +5,11 @@ This information should be useful even if your host doesn't use Multicraft as th
 ***
 **Step 1: Download the Required Files**
 * **Vanilla Minecraft Server** - This is the vanilla Minecraft server. Download from: [minecraft.net/en-us/download/server](https://www.minecraft.net/en-us/download/server)
-The current server file downloads as "**server.jar**"
+The current server file downloads as "**server.jar**".
 
 ![download vanilla mc](https://i.imgur.com/u3NxEOF.jpg)
 * **Fabric Loader** - This is the "modding toolchain" that we use to load the mod Carpet. Download from: [fabricmc.net/use](https://fabricmc.net) Click Server -> Download installer (Universal/.JAR).
-The current Fabric server downloads as "**fabric-installer-0.5.2.39**"
+The current Fabric server downloads as "**fabric-installer-0.5.2.39**".
 
 ![fabric](https://i.imgur.com/jnSv8eL.jpg)
 * **Carpet** - This is the Carpet mod. Download from [github.com/gnembon/fabric-carpet/releases](https://github.com/gnembon/fabric-carpet/releases)
