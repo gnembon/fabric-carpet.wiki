@@ -10,7 +10,7 @@ Welcome to the carpet mod wiki!
 
 ## How to control fake players for simulating real behaviours
 
-## Server administration and carpet.conf file
+## [Server administration and carpet.conf file]{https://github.com/gnembon/fabric-carpet/wiki/Server-Configuration-File-(carpet.conf)}
 
 # What is scarpet
 
