@@ -35,7 +35,7 @@ Cos gnembon initially made it so that you could place down carpets and they woul
 
 ## How to use scarpet apps
 
-You can go to <https://www.github.com/gnembon/scarpet/tree/master/programs> and get all the apps you want
+You can go to [this](https://www.github.com/gnembon/scarpet/tree/master/programs) page and get all the apps you want
 Then go to world saves file, and create a new folder called `scripts` and in it put all your .sc files
 Then open the game and type in command `/script load scriptname`
 Then the script will run. Some apps require you to add `global` at the end, in which case it will tell you (usually in the form of an error message) and then you just do `/script load scriptname global`
