@@ -44,3 +44,7 @@ Then the script will run. Some apps require you to add `global` at the end, in w
 
 Open a new file in your `scripts` folder caled `scriptname.sc` and then write whatever code you want, and then run it to see if it works.
 Pro tip: Do this in a specific world, away from anything delicate. Test your scripts there THEN take them over to your actual world where you may wish to use them.
+
+### Help! I wanna scarpet but IDK how!
+
+That's ok, cos there are some [docs](https://www.github.com/gnembon/fabric-carpet/tree/master/docs/scarpet/Documentation.md) which explain it all
