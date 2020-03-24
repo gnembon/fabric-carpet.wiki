@@ -48,3 +48,13 @@ Pro tip: Do this in a specific world, away from anything delicate. Test your scr
 ### Help! I wanna scarpet but IDK how!
 
 That's ok, cos there are some docs [here](https://www.github.com/gnembon/fabric-carpet/tree/master/docs/scarpet/Documentation.md) which explain it all. It just takes some practice and dedication, and you'll get there in the end. Perseverance is the defining factor of a winner. (I feel like Socrates now)
+
+#### How to make it easier?
+
+Scarpet currently has support for the following editors:
+
+* [Notepad++](https://github.com/gnembon/fabric-carpet/tree/master/docs/scarpet/resources/editors/npp) (by gnembon): Get the most current version
+
+* [IntellijIDEA](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/resources/editors/idea/Idea.md) (by gnembon): Read the document
+
+* [VScode](https://github.com/ImUrX/vscode-scarpet/releases) (by Uriel/ImUrX): Get the latest version and install it into VSCode using instructions on Readme if you don't know how
