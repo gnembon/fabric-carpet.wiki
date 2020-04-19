@@ -47,7 +47,7 @@ Also enables brown carpet placement action if 'carpets' rule is turned on as wel
   
 ## commandDraw
 Enables /draw commands  
-... allows for drawing simple shapes  
+... allows for drawing simple shapes or other shapes which are sorta difficult to do normally  
 * Type: `String`  
 * Default value: `true`  
 * Suggested options: `true`, `false`  
