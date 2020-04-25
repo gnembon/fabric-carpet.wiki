@@ -38,14 +38,6 @@ Scarpet currently has support for the following editors:
 
 [Scarpet API docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/Documentation.md)
 
-## Editor support
-
-[Notepad++](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/resources/editors/npp/scarpet.xml)
-
-[Intellij IDEA keyword sets](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/resources/editors/idea/)
-
-[Vscode Autocompletion](https://github.com/imurx/vscode-scarpet)
-
 ## Changelog
 
 ### v1.6
