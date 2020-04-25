@@ -2,6 +2,10 @@
 
 "Scarpet is a fully featured, in-game, programming language that you can use to code new tools and new behaviours, and all of it's in-game, preserving the vanilla feel. Ummm, so it works little bit like datapacks. So if you have an itch to, maybe do some, err programming in minecraft, or you haven't programmed, and you just want to learn how to code, in your favourite game, that might be a good place to start" - gnembon
 
+## How to get scarpet
+
+Scarpet comes built into the carpet mod. Check the releases page of this repo for the most recent version, and the changelog at the bottom to see what's new
+
 ## How to use scarpet apps
 
 You can go to [this](https://www.github.com/gnembon/scarpet/tree/master/programs) page and get all the apps you want
@@ -33,10 +37,6 @@ Scarpet currently has support for the following editors:
 ## Documentation and Examples
 
 [Scarpet API docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/Documentation.md)
-
-## How to get scarpet
-
-[Get scarpet with carpet mod](https://github.com/gnembon/fabric-carpet/releases)
 
 ## Editor support
 
