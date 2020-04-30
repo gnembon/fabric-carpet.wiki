@@ -41,6 +41,7 @@ Scarpet currently has support for the following editors:
 ## Changelog
 
 ### v1.6
+ - added `gamemode`(which accepts strings, case insensitive, or numbers 0-3), `jumping` which makes you jump continuously, and `jump` to make you jump once and `silent` and `gravity` with boolean modifiers to `modify`
  - added `query(e, 'category')` to get mob category: hostile, passive, ambient, water, misc
  - scarpet programs loaded via world scripts folders are now referred to as scarpet apps.
  - functions are now proper function values, and are closures thanks to the redefined `outer` call, so they can hold state. Good alternative to global values.
