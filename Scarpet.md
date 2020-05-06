@@ -48,7 +48,7 @@ Scarpet currently has support for the following editors:
  - `scoreboard_remove(objective, player)` will now remove score for a given key
  - added `format()` function to allow for text formatting, including custom RBG colors for 1.16
  - added `gamemode`(which accepts strings, case insensitive, or numbers 0-3), `jumping` which makes you jump continuously, and `jump` to make you jump once, `silent` and `gravity` with boolean modifiers and `fire` with no. of fire ticks (0 for extinguishing) to `modify`
- - added `query(e, 'category')` to get mob category: monster, creature, ambient, water_creature, misc
+ - added `query(e, 'category')` to get mob category: monster, creature, ambient, water_creature, misc and water_ambient in 1.16+
  - scarpet programs loaded via world scripts folders are now referred to as scarpet apps.
  - functions are now proper function values, and are closures thanks to the redefined `outer` call, so they can hold state. Good alternative to global values.
  - added anonymous functions via `_(args) -> body`
