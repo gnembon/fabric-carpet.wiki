@@ -41,6 +41,10 @@ Scarpet currently has support for the following editors:
 ## Changelog
 
 ### v1.6
+ - `place_item` can now handle non-block items, like bonemeal, flint and steel, or axes
+ - added `spawn_potential`
+ - added `structure_eligibility` that works like `structures`, but return structure information based on seed, not the structures actually placed in the world
+ - fixed multiline strings in apps causing error lines in error reports and stack traces to be offset. 
  - `scoreboard_remove(objective, player)` will now remove score for a given key
  - added `format()` function to allow for text formatting, including custom RBG colors for 1.16
  - added `gamemode`(which accepts strings, case insensitive, or numbers 0-3), `jumping` which makes you jump continuously, and `jump` to make you jump once, `silent` and `gravity` with boolean modifiers and `fire` with no. of fire ticks (0 for extinguishing) to `modify`
