@@ -235,7 +235,7 @@ Applies to pistons, observers, droppers, repeaters, stairs, glazed terracotta et
 Sets the horizontal random angle on TNT for debugging of TNT contraptions  
 Set to -1 for default behavior  
 * Type: `double`  
-* Default value: `0.0`  
+* Default value: `-1`  
 * Suggested options: `-1`  
 * Categories: `TNT`  
 * Additional notes:  
