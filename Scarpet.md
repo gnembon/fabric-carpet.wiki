@@ -41,6 +41,10 @@ Scarpet currently has support for the following editors:
 ## Changelog
 
 ### v1.6
+ - arguments for `schedule` and `task `will be evaluated at the time of call, so things like `loop(10, task( _(outer(_))->print(_)))` now pass arguments as you would expect them to do.
+ - added `task_dock` to allow tasks to run a block of code in a server-synchronized fashion
+ - fixed multiple typos in scarpet docs (thanks to James103)
+ - fixed double evaluation in `spawn` function
  - `place_item` can now handle non-block items, like bonemeal, flint and steel, or axes
  - added `spawn_potential`
  - added `structure_eligibility` that works like `structures`, but return structure information based on seed, not the structures actually placed in the world
