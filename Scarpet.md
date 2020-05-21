@@ -40,7 +40,7 @@ Scarpet currently has support for the following editors:
 
 ## Changelog
 
-### v1.6ù
+### v1.6
  - added `reload_chunk `to resend chunk data to the clients, and added option to set_biome not to update chunk data with the clients
  - added `add_chunk_ticket `to temporarily load remote chunks. Only natural chunk tickets are supported at the moment
 results of poi come out sorted by center distance as of now.
