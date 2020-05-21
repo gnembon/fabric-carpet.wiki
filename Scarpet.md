@@ -40,7 +40,13 @@ Scarpet currently has support for the following editors:
 
 ## Changelog
 
-### v1.6
+### v1.6ù
+ - added `reload_chunk `to resend chunk data to the clients, and added option to set_biome not to update chunk data with the clients
+ - added `add_chunk_ticket `to temporarily load remote chunks. Only natural chunk tickets are supported at the moment
+results of poi come out sorted by center distance as of now.
+ - added `portal_cooldown `and `portal_timer `to entity API query and modify
+ - better handling of errors in docked section of threaded tasks to merge stack traces all the way to the top of the thread
+ - renamed 'vine' material to 'vegetation' and 'redstone_bits' to 'decoration'
  - arguments for `schedule` and `task `will be evaluated at the time of call, so things like `loop(10, task( _(outer(_))->print(_)))` now pass arguments as you would expect them to do.
  - added `task_dock` to allow tasks to run a block of code in a server-synchronized fashion
  - fixed multiple typos in scarpet docs (thanks to James103)
