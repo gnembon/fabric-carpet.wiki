@@ -36,7 +36,7 @@ That works because that succeeds for a lot of blocks. Doing perfect `==` for a s
 
 Note we need to quote the expression since there are other parameters for the command that come after
 
-*** Using `/script scan <origin> <from> <to> expr`
+### Using `/script scan <origin> <from> <to> expr`
 
 This is a more generalised command that evaluates an expression in the area. Instead of relying on the command to draw blocks, we can draw them ourselves using `set` command:
 
