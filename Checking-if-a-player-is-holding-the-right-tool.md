@@ -20,7 +20,7 @@ __holding_hoe(player) -> (
     )
 )
 ```
-This works, but it's quite bulky and ugly. Luckily scarpet supports regex comparisons (if you don't know what that is, there are many tutorials online explaining), allowing us to test simply if the id of the item contains a string. In this case, all hoes have `'_hoe'` in their id, so we can use the `~` operator to check if that is found in our string:
+This works, but it's quite bulky and ugly. Luckily scarpet supports regex comparisons (if you don't know what that is, there are many tutorials online explaining), allowing us to test simply if the id of the item contains a string. In this case, all hoes have `'_hoe'` in their id, so we can use the `~` [operator](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/language/Operators.md#matching-operator-) to check if that is found in our string:
 ```
 __holding_hoe(player) -> (
     item_in_main_hand = query(player, 'holds', 'mainhand'):0;
