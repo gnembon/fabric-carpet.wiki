@@ -27,10 +27,12 @@ __holding_hoe(player) -> (
     return(item_in_main_hand ~ '_hoe')
 )
 ```
-Much better. And it works, too. Now let's compact it even more. According to the [docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/api/Entities.md#entity-manipulation), `entity ~ string` is an alias for `query(entity, string)`. Since if `slot?` is not specified it defaults to `'mainhand'`, `query(player, 'holds', 'mainhand') <=> query(player, 'holds') <=> player ~ 'holds'`. To get the id of the item the player has in their main hand, therefore, we can just write `(player ~ 'holds'):0`, so in the end our function ends up looking like this:<br>
+Much better. And it works, too. Now let's compact it even more. According to the [docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/api/Entities.md#entity-manipulation), `entity ~ feature` is an alias for `query(entity, feature)`. Since if `slot?` is not specified it defaults to `'mainhand'`, `query(player, 'holds', 'mainhand') <=> query(player, 'holds') <=> player ~ 'holds'`. To get the id of the item the player has in their main hand, therefore, we can just write `(player ~ 'holds'):0`, so in the end our function ends up looking like this:<br>
 `__holding_hoe(player) -> (player ~ 'holds'):0 ~ '_hoe'`<br>
 _Note that even though the `~` operator is used twice here, it has different functions. This is explained in greater detail in the documentation._<br>
 <br>
 Now the final step is to check if the player is simply holding the correct tool, not just whether they are holding a hoe. This means that if we want to check if a player is holding a pickaxe, we need to be able to check if `(player ~ 'holds'):0 ~ '_pickaxe'`, so we need to be able to change the regex string. The easiest way to do this is by allowing the regex to be passed to the function as an argument. So our function would finally look like this:<br>
 `__holding_right_tool(player, tool) -> (player ~ 'holds'):0 ~ tool`<br>
-Pretty cool stuff. Now if we want to check if gnembon is holding a shovel, we write `__holding_right_tool(player('gnembon'), '_shovel')`, and the function does the job for us. If you wanna use this in the game rather than inside a carpet script (.sc file), you will first need to use `/script run __holding_right_tool(player, tool) -> (player ~ 'holds'):0 ~ tool` to define the function, and then use it with `/script run __holding_right_tool(player('gnembon'), '_pickaxe')`.
+<br>
+Pretty cool stuff. Now if we want to check if gnembon is holding a shovel, we write `__holding_right_tool(player('gnembon'), '_shovel')`, and the function does the job for us.<br>
+If you wanna use this in the game rather than inside a carpet script (.sc file), you will first need to use `/script run __holding_right_tool(player, tool) -> (player ~ 'holds'):0 ~ tool` to define the function, and then use it with `/script run __holding_right_tool(player('gnembon'), '_pickaxe')`.
