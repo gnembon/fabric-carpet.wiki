@@ -41,6 +41,11 @@ Scarpet currently has support for the following editors:
 ## Changelog
 
 ### v1.6
+ - added `__on_player_connects `and `__on_player_disconnects `events
+ - added `view_distance()` as reported by the game
+ - events now cannot be registered and handled in libraries and imports. each app has to define its callbacks directly in the app main file to handle those.
+ - added `draw_shape` allowing rendering of custom shapes to clients. Vanilla clients connected to carpet servers will receive replacement rendering based on dust particles. Drawn shapes can be static, or follow entities.
+GitHub
  - cleaner log when placing structures and features
  - added `reload_chunk `to resend chunk data to the clients, and added option to set_biome not to update chunk data with the clients
  - added `add_chunk_ticket `to temporarily load remote chunks. Only natural chunk tickets are supported at the moment
