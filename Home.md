@@ -34,3 +34,7 @@ Cos gnembon initially made it so that you could place down carpets and they woul
 Learning [Scarpet](https://github.com/gnembon/fabric-carpet/wiki/Scarpet) is not trivial, but doesn't have to be difficult. Here are a few pages that you can use to learn how to use it in carpet:
 
 ### [How to draw a sphere](https://github.com/gnembon/fabric-carpet/wiki/How-to-Draw-a-Sphere)
+
+### [A small youtube playlist showcasing the capabilities of scarpet](https://www.youtube.com/playlist?list=PL-XC9-ChVmOoY_Qaub1YPhQcrJMRbjOqg)
+
+It showcases what scarpet is capable of, and how to get it to do what you want.
