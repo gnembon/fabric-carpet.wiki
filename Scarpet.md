@@ -41,6 +41,17 @@ Scarpet currently has support for the following editors:
 ## Changelog
 
 ### v1.6
+ - added 'cylinder' shape to scarpet shapes
+ - ability of sending shapes via `draw_shape `in bulk to minimize network packets
+ - duration of shapes can be set to 0 - this turns them off immediately
+ - added ability for shapes to snap to various combinations of coordinates, not only to all of them
+ - switched to 64bit FNV-1a algorithm for keying of shapes to minimize collisions
+ - optimized rendering of shapes that do not render all faces/lines
+ - shapes that `follow` entities now move smoothly with high framerates, not just 20/s
+ - inventories for players can be specified as strings (player names) as well as 'enderchest_<Player>' to denote their enderchest content
+ -  added hunger, saturation, exhaustion and add_exhaustion to (player) entity API
+ - added read_file, delete_file, and write_file as preferred functions to access external files. use of load_app_data and store_app_data on external files is now deprecated (still supported) and its use is limited to the system managed app tag.
+ - added the ability to handle textual files, apart from nbt files.
  - added `__on_player_connects `and `__on_player_disconnects `events
  - added `view_distance()` as reported by the game
  - events now cannot be registered and handled in libraries and imports. each app has to define its callbacks directly in the app main file to handle those.
