@@ -1,6 +1,6 @@
 ## Getting scripts
 ### The scarpet repo
-Before you install any scripts in your world(s), you need to actually have scripts. You can check the [scarpet repository](https://github.com/gnembon/scarpet) for scripts which you might be interested in. If you know a little bit about scarpet the scripts in the repo are pretty self-explanatory, but most of them are featured in [videos](https://www.youtube.com/channel/UCRtyLX-ej-H1PSiaw8g9aIA/videos) made by gnembon showcasing things you can do with scarpet where he explains how each script works.
+Before you install any scripts in your world(s), you need to actually have scripts. You can check the [scarpet repository](https://github.com/gnembon/scarpet) for scripts which you might be interested in. If you know a little bit about scarpet the scripts in the repo are pretty self-explanatory, but most of them are featured in [videos](https://www.youtube.com/playlist?list=PL-XC9-ChVmOoY_Qaub1YPhQcrJMRbjOqg) showcasing things you can do with scarpet where he explains how each script works.
 ### Writing your own stuff
 Currently there is scarpet editor support for Notepad++, Intellij IDEA keyword sets, and Vscode Autocompletion, but if more are added you can find them all [here](https://github.com/gnembon/scarpet#editor-support); go ahead and grab the one specific to your favourite editor and get writing!
 ## File shenanigans
