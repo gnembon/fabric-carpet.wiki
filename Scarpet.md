@@ -41,6 +41,29 @@ Scarpet currently has support for the following editors:
 ## Changelog
 
 ### v1.6
+ - allowed for much smaller transparencies for scarpet client-facing shapes
+ - allowed for /\-+_/ characters in file names for app accessed files
+ - improved performance in handling ops in NBT tags
+ - added more options to handle block properties and block data support for set
+ - added parse_nbt and encode_nbt as ways to convert scarpet values from and to nbt tags
+ - added `nbt` and `nbt_merge `to entity modify API
+ - added `unix_time()` and `convert_date()` for date / time manipulations
+ - added support for block position arguments and triples for `scan`, `volume`, `rect` and `diamond`
+ - added hooks for `__on_player_chooses_recipe `and `__on_player_switches_slot` events
+ - added `recipe_data()` and `crafting_remaining_item()` - for convenient and easy crafting scripts
+ - added optional player argument to print. when called print(player, msg) it will only display this message to that player.
+ - added `cylinder` shape to scarpet shapes
+ - ability of sending shapes via `draw_shape` in bulk to minimize network packets
+ - duration of shapes can be set to 0 - this turns them off immediately
+ - added ability for shapes to snap to various combinations of coordinates, not only to all of them
+ - switched to 64bit FNV-1a algorithm for keying of shapes to minimize collisions
+ - optimized rendering of shapes that do not render all faces/lines
+ - shapes that 'follow' entities now move smoothly with high framerates, not just 20/s
+ - inventories for players can be specified as strings (player names) as well as 'enderchest_' to denote their enderchest content
+ - added hunger, saturation, exhaustion and add_exhaustion to (player) entity API
+ - added read_file, delete_file, and write_file as preferred functions to access external files. use of load_app_data and  -  - store_app_data on external files is now deprecated (still supported) and its use is limited to the system managed app tag.
+ - added the ability to handle textual files, apart from nbt files.
+ - added mob_counts() (1.16 +) to query mob cap information in scripts
  - added 'cylinder' shape to scarpet shapes
  - ability of sending shapes via `draw_shape `in bulk to minimize network packets
  - duration of shapes can be set to 0 - this turns them off immediately
