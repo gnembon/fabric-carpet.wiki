@@ -13,11 +13,11 @@ See the mod showcase on [youtube](https://www.youtube.com/watch?v=Lt-ooRGpLz4) f
 
 ## Is it client only?
 
-It's a mod for clients and servers.
+No dummy, that's why further down the page there is a heading called '*Server* administration and carpet.conf file'
 
 ## Why it is called 'carpet mod' and how it affects carpets?
 
-Because gnembon initially made it so that you could place down carpets and they would tell you information.
+Cos gnembon initially made it so that you could place down carpets and they would tell you stuff.
 
 ## How can I learn to use carpet mod?
 
