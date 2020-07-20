@@ -41,6 +41,9 @@ Scarpet currently has support for the following editors:
 ## Changelog
 
 ### v1.7
+ - addition on maps treats them like sets and produces merged maps. Lists operations are still propritizing vector approach, not lists approach.
+ - new structure and plop (world gen) API for 1.16.2 (incoming) support for features and structures in json. Your previous names used with structure API and especially plop will not work but going forwards, names will be compatible with Mojang datapack specs.
+ - documented how to setup scarpet markers as armorstand type markers
  - Officially supported new map and list constructor syntax. You have 1.4.0 and are missing `{}` and `[]` - don't worry - it works in 1.4 as well, it is just not documented. Previous functional notation (using `m()` and `l()` ) is fully supported and the 'proper' way to do it.
  - `->` operator in map constructor context now returns a tuple of its arguments. To construct a set of functions, you would have to add them one by one now, as `->` will be creating pairs, not defining functions
 Previously:
