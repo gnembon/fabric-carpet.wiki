@@ -41,6 +41,16 @@ Scarpet currently has support for the following editors:
 ## Changelog
 
 ### v1.7
+ - changed and expanded available entity descriptors for entity_list and entity_area, Now they support all entity types and categorizations. Previous 
+ - descriptors that were not consistent, like 'players' or 'items' are removed.
+ - improved precision of entity targetting with entity_area.
+ - added label to supported shapes as floating text
+ - allow for discrete snapping of client shapes, using 'dxdydz' as opposite to 'xyz'
+ - type of 'task' is reported properly
+ - expanded entity API with 'path', 'brain', 'active_block', and 'breaking_progress' functions
+ - solved hash collisions for shapes caused by vanilla vec3d(-8,8,-8) == vec3d(8,8,8)
+ - added `__on_player_swaps_hands` event handles
+ - fixed issue where command-defined events were preventing apps events from registering
  - attached entity events (via `entity_event`) will execute with the context (dimension, position, etc) of the entity
  - events of taking damage, block breaking, and using item are called a bit earlier - before they have an effect in vanilla
  - fixed nbt values reporting their initial value despite being modified
