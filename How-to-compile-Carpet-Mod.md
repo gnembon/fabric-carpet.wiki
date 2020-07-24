@@ -7,4 +7,4 @@ The reason you might want to do this is so that you can get the .jar file with t
 3) Run the task `gradlew remapJar` in the directory with all the extracted files
 4) The generated .jar file should be in `fabric-carpet\build\libs`. In it you will see two files:
 ![image](https://i.imgur.com/lFne1mI.png)
-5) Copy the second file into your mods folder, it will work!
+5) Copy the file without the -dev suffix into your mods folder, it will work!
