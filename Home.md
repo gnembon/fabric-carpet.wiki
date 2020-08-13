@@ -1,5 +1,7 @@
 Welcome to the carpet mod wiki!
 
+Other languages: [中文版](https://github.com/HeartyYF/fabric-carpet-Wiki-CN/wiki)
+
 # What is carpet mod?
 
 Carpet Mod is a mod for vanilla Minecraft that allows you to take full control of what matters from a technical perspective of the game.
