@@ -1,15 +1,25 @@
 ## carpet-extra
+More whacky and crazy features, that feel less 'vanilla', but for sure are worth checking out, including autocrafting, block-placing dispensers, and even chicken-shearing!
+
 https://github.com/gnembon/carpet-extra
 
 ## carpet-autoCraftingTable
+
+Due to compatibility issues with vanilla and other mods, download auto crafting table by Skyrising as a separate add-on to carpet
+
 https://github.com/gnembon/carpet-autoCraftingTable
 
 ## skyblock
+
+Skyblock mod that removes blocks while keeping all the important invisible world components
+
 https://github.com/skyrising/skyblock/releases/tag/v1.1-fc (1.15.x)
 
 https://github.com/skyrising/skyblock/releases/tag/v1.0-fc (1.14.4)
 
 ## Carpet-TIS-Addition
+carpet extension mod developed by TIS Trinity Union server.
+
 https://github.com/TISUnion/Carpet-TIS-Addition
 
 ## carpet-addons
