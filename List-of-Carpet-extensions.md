@@ -24,3 +24,8 @@ https://github.com/TISUnion/Carpet-TIS-Addition
 
 ## carpet-addons
 https://github.com/whoImT/carpet-addons
+
+## minitweaks
+Some small game mechanic changes, mainly for survival
+
+https://github.com/manyrandomthings/minitweaks
