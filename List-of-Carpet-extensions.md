@@ -29,3 +29,8 @@ https://github.com/whoImT/carpet-addons
 Some small game mechanic changes, mainly for survival
 
 https://github.com/manyrandomthings/minitweaks
+
+## carpet-discarpet
+Adds a couple discord functions to scarpet
+
+https://github.com/replaceitem/carpet-discarpet
