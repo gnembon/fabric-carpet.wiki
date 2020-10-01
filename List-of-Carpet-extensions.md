@@ -13,8 +13,8 @@ https://github.com/gnembon/carpet-autoCraftingTable
 
 Skyblock mod that removes blocks while keeping all the important invisible world components
 
+https://github.com/skyrising/skyblock/releases/tag/v1.2-fc (1.16.x)
 https://github.com/skyrising/skyblock/releases/tag/v1.1-fc (1.15.x)
-
 https://github.com/skyrising/skyblock/releases/tag/v1.0-fc (1.14.4)
 
 ## Carpet-TIS-Addition
