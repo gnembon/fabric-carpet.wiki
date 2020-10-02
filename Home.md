@@ -29,7 +29,7 @@ Cos gnembon initially made it so that you could place down carpets and they woul
 
 <https://www.youtube.com/watch?v=Lt-ooRGpLz4&t=1685s>
 
-## [Server administration and carpet.conf file](https://github.com/gnembon/fabric-carpet/wiki/Server-Configuration-File-(carpet.conf))
+## [Carpet configuration and carpet.conf file](https://github.com/gnembon/fabric-carpet/wiki/Carpet-Configuration)
 
 # Scarpet notes
 
