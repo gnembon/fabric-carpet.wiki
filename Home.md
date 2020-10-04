@@ -37,6 +37,6 @@ Learning [Scarpet](https://github.com/gnembon/fabric-carpet/wiki/Scarpet) is not
 
 ### [How to draw a sphere](https://github.com/gnembon/fabric-carpet/wiki/How-to-Draw-a-Sphere)
 
-### [A small youtube playlist showcasing the capabilities of scarpet](https://www.youtube.com/playlist?list=PL-XC9-ChVmOoY_Qaub1YPhQcrJMRbjOqg)
+### [A small youtube playlist showcasing the capabilities of scarpet](https://www.youtube.com/playlist?list=PLgA6K3wO5hB7gVZ8U4igB835jxkLPmCDM)
 
 It showcases what scarpet is capable of, and how to get it to do what you want.
