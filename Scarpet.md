@@ -34,6 +34,8 @@ Scarpet currently has support for the following editors:
 
 * [VScode](https://github.com/ImUrX/vscode-scarpet/releases) (by Uriel/ImUrX): Get the latest version and install it into VSCode using instructions on Readme if you don't know how
 
+* [Atom](https://github.com/replaceitem/scarpet-language-atom) (by replaceitem): Installation instructions are in Readme
+
 ## Documentation and Examples
 
 [Scarpet API docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/Documentation.md)
