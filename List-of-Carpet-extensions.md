@@ -32,7 +32,13 @@ Some small game mechanic changes, mainly for survival
 
 https://github.com/manyrandomthings/minitweaks
 
-## carpet-discarpet
+## Discarpet
 Adds discord bot functions to scarpet
 
 https://github.com/replaceitem/carpet-discarpet
+
+
+## scarpet-additions
+Adds various functions to scarpet
+
+https://github.com/replaceitem/scarpet-additions
