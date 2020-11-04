@@ -43,28 +43,6 @@ XP orbs combine with other into bigger orbs
 * Required options: `true`, `false`  
 * Categories: `FEATURE`  
   
-## commandAITracker
-Turns on extra information about mobs above and around them  
-Controlled via 'ai_tracker' command  
-* Type: `boolean`  
-* Default value: `true`  
-* Required options: `true`, `false`  
-* Categories: `COMMAND`, `SCARPET`  
-* Additional notes:  
-  * It has an accompanying command  
-  * It controls an accompanying Scarpet App  
-  
-## commandCamera
-Turns on internal camera path tracing app  
-Controlled via 'camera' command  
-* Type: `boolean`  
-* Default value: `true`  
-* Required options: `true`, `false`  
-* Categories: `COMMAND`, `SCARPET`  
-* Additional notes:  
-  * It has an accompanying command  
-  * It controls an accompanying Scarpet App  
-  
 ## commandDistance
 Enables /distance command to measure in game distance between points  
 Also enables brown carpet placement action if 'carpets' rule is turned on as well  
@@ -109,17 +87,6 @@ Enables /log command to monitor events via chat and overlays
 * Additional notes:  
   * It has an accompanying command  
   * Can be limited to 'ops' only, or a custom permission level  
-  
-## commandOverlay
-Allows to add extra graphical debug information  
-Controlled via 'overlay' command  
-* Type: `boolean`  
-* Default value: `true`  
-* Required options: `true`, `false`  
-* Categories: `COMMAND`, `SCARPET`  
-* Additional notes:  
-  * It has an accompanying command  
-  * It controls an accompanying Scarpet App  
   
 ## commandPerimeterInfo
 Enables /perimeterinfo command  
