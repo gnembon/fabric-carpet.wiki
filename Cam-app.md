@@ -1,6 +1,6 @@
 Since [carpet 1.14 release](https://github.com/gnembon/fabric-carpet/releases), the command to switch between spectator and survival mode (`/s`and `/c`) has been [removed in favour](https://discord.com/channels/211786369951989762/573613501164159016/710168639315247149) of a scarpet app. The app is called [cam.sc](https://github.com/gnembon/scarpet/blob/master/programs/survival/cam.sc), and once loaded, you can just type `/cam` to toggle between gamemodes. If "cam" is too long for you, just change the name of the file to whatever you want. Maybe `/sc`? To get the code, click the `raw` button on the right and copy paste everything into a text file with whatever name you want.
 
-The main advantage of the scarpet script over the carpet command is that the app is customizable: by default, it functions as a "fair cammera mode", meaning it can't be used to escape death, by means of the following features, all of which can be disabled:
+The main advantage of the scarpet script over the carpet command is that the app is customizable: by default, it functions as a "fair camera mode", meaning it can't be used to escape death, by means of the following features, all of which can be disabled:
 * It has a timer (default 3 seconds) so players cannot switch instantly. Set `global_survival_timeout = 0;` in line 8 to disbale this.
 * Player needs to be on the ground to switch to spectator. Delete or comment (add `//` in front) line 13 to disable.
 * Player can't be drowning. Delete or comment line 14.
