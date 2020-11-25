@@ -230,7 +230,74 @@ Lets the game run as fast as it can for a set amount of time. 72000 ticks is 1 h
 
 Makes minecraft work like the game of the same name. Time only advances when you move.
 
-_TODO: /counter, /player, /profile, /script, /track?_
+## Player
+
+Create fake players that act almost exactly like real players. 
+
+#### Usage: `/player <name> spawn`
+
+Spawn a player with the given name at your current location in your current game mode
+
+#### Usage: `/player <name> attack <continuous | interval ? | once>`
+
+The player performs the left click equivalent action
+
+#### Usage: `/player <name> use <continuous | interval ? | once>`
+
+The player performs the right click equivalent action
+
+#### Usage: `/player <name> mount`
+
+The player rides a near by thing which is rideable
+
+#### Usage: `/player <name> dismount`
+
+The player gets off whatever it is currently riding
+
+#### Usage: `/player <name> drop`
+
+The player drops the item they are currently holding
+
+#### Usage: `/player <name> dropStack`
+
+
+
+#### Usage: `/player <name> jump`
+
+#### Usage: `/player <name> kill`
+
+#### Usage: `/player <name> look <up | down | north | south | east | west | at <x y z>>`
+
+The player looks in the given direction
+
+#### Usage: `/player <name> move <backward | forward | left | right>`
+
+The player moves in the given direction
+
+#### Usage: `/player <your name> shadow`
+
+This will replace you with a fake player on the server. It will continue to perform any scheduled actions that you have set. This only works on servers ( not single player)
+
+#### Usage: `/player <name> sneak`
+
+#### Usage: `/player <name> unsneak`
+
+#### Usage: `/player <name> sprint`
+
+#### Usage: `/player <name> unsprint`
+
+#### Usage: `/player <name> stop`
+
+The player stops moving and cancels all actions the player is doing
+
+#### Usage: `/player <name> swapHands`
+
+The player swaps the items in their main and off hands
+
+#### Usage: `/player <name> turn`
+
+
+_TODO: /counter, /profile, /script, /track? Finish /player_
 
 # Carpet extra
 _TODO: Discuss whether this should stay here or be moved there_
