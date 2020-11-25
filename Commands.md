@@ -186,9 +186,51 @@ Returns the potential spawning spaces in 128-block radius around the specified c
 
 Returns the potential spawning spaces in 128-block radius around the specified coordinate and also the potential spawning spaces for the specified mob
 
+## Tick
 
+Gives you various ways to change the way time passes in the game
 
-_TODO: /counter, /player, /tick, /profile, /script, /track?_
+#### Usage: `/tick health [ticks]`
+
+By default monitors the game for 5 sec/ 100 ticks. Returns the average amount of time per tick spent on various tasks by the game. These include:
+* Network
+* Autosave
+* Off-Tick Tasks
+* Mob Spawning
+* Chunk Loading
+* Chunk Unloading
+* Block Updates
+* Entity Ticks
+* Block Entity Ticks
+* Villages & Raids
+* Environment
+The total time per tick should stay below 50ms to keep the world from lagging.
+
+#### Usage: `/tick entities [ticks]`
+
+Works like the health command but returns the 10 entities for count and CPU time.
+
+#### Usage: `/tick freeze`
+
+This will stop the processing of entities, world clocks, block updates, and redstone while still letting the player move freely. Typing `/tick freeze` again will resume processing of everything.
+
+#### Usage: `/tick step [ticks]`
+
+While frozen you can use this command to advance the world by the given number of ticks. Note: these are game ticks, there are 2 game ticks for every redstone tick. So `/tick step 20` would advance the game 1 second because there are 20 game ticks per second even though there are only 10 redstone ticks per second.
+
+#### Usage: `/tick rate [tps]`
+
+Changes the rate at which things happen in the game. The default value is 20.0. Higher values make the game run faster, while lower values make it run slower. You may want to enable `smoothClientAnimations` to slow the client side animations as well.
+
+#### Usage: `/tick warp [ticks] [cmd]`
+
+Lets the game run as fast as it can for a set amount of time. 72000 ticks is 1 hour of game time. You can cancel the current warp by typeing `/tick warp 0`
+
+#### Usage: `/tick superHot `
+
+Makes minecraft work like the game of the same name. Time only advances when you move.
+
+_TODO: /counter, /player, /profile, /script, /track?_
 
 # Carpet extra
 _TODO: Discuss whether this should stay here or be moved there_
