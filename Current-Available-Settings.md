@@ -34,7 +34,7 @@ Which is normal with decent farms and contraptions
 * Required options: `true`, `false`  
 * Categories: `SURVIVAL`, `CLIENT`  
 * Additional notes:  
-  * Its a client command so can be issued when connecting to non-carpet servers. In client-server setting it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
 ## combineXPOrbs
 XP orbs combine with other into bigger orbs  
@@ -188,7 +188,7 @@ but this also means it will work on vanilla servers as well
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
   * Must be between 0 and 1  
-  * Its a client command so can be issued when connecting to non-carpet servers. In client-server setting it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
 ## creativeFlySpeed
 Creative flying speed multiplier  
@@ -201,7 +201,7 @@ but this also means it will work on vanilla servers as well
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
   * Must be a positive number  
-  * Its a client command so can be issued when connecting to non-carpet servers. In client-server setting it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
 ## creativeNoClip
 Creative No Clip  
@@ -217,7 +217,7 @@ allow the player to enter blocks
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
-  * Its a client command so can be issued when connecting to non-carpet servers. In client-server setting it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
 ## ctrlQCraftingFix
 Dropping entire stacks works also from on the crafting UI result slot  
@@ -319,7 +319,7 @@ Improves visibility, but looks weird
 * Required options: `true`, `false`  
 * Categories: `CLIENT`  
 * Additional notes:  
-  * Its a client command so can be issued when connecting to non-carpet servers. In client-server setting it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
 ## forceloadLimit
 Customizable forceload chunk limit  
@@ -559,7 +559,7 @@ works only in SP, and will slow down players
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`, `SURVIVAL`, `CLIENT`  
 * Additional notes:  
-  * Its a client command so can be issued when connecting to non-carpet servers. In client-server setting it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
 ## spawnChunksSize
 Changes size of spawn chunks  
