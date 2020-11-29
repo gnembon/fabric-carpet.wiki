@@ -59,7 +59,7 @@ Enables /draw commands
 ... allows for drawing simple shapes or  
 other shapes which are sorta difficult to do normally  
 * Type: `String`  
-* Default value: `true`  
+* Default value: `ops`  
 * Suggested options: `true`, `false`, `ops`  
 * Categories: `COMMAND`  
 * Additional notes:  
@@ -102,7 +102,7 @@ Enables /perimeterinfo command
 ## commandPlayer
 Enables /player command to control/spawn players  
 * Type: `String`  
-* Default value: `true`  
+* Default value: `ops`  
 * Suggested options: `true`, `false`, `ops`  
 * Categories: `COMMAND`  
 * Additional notes:  
@@ -147,7 +147,7 @@ won't be able to load apps or /script run
 ## commandSpawn
 Enables /spawn command for spawn tracking  
 * Type: `String`  
-* Default value: `true`  
+* Default value: `ops`  
 * Suggested options: `true`, `false`, `ops`  
 * Categories: `COMMAND`  
 * Additional notes:  
@@ -157,7 +157,7 @@ Enables /spawn command for spawn tracking
 ## commandTick
 Enables /tick command to control game clocks  
 * Type: `String`  
-* Default value: `true`  
+* Default value: `ops`  
 * Suggested options: `true`, `false`, `ops`  
 * Categories: `COMMAND`  
 * Additional notes:  
@@ -167,7 +167,7 @@ Enables /tick command to control game clocks
 ## commandTrackAI
 Allows to track mobs AI via /track command  
 * Type: `String`  
-* Default value: `true`  
+* Default value: `ops`  
 * Suggested options: `true`, `false`, `ops`  
 * Categories: `COMMAND`  
 * Additional notes:  
@@ -268,16 +268,6 @@ Mobs spawned follow range
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`  
-  
-## fastRedstoneDust
-Lag optimizations for redstone dust  
-by Theosib  
-.. also fixes some locational behaviours or vanilla redstone MC-11193  
-so behaviour of locational vanilla contraptions is not guaranteed  
-* Type: `boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
 ## fillLimit
 Customizable fill/clone volume limit  
@@ -586,7 +576,7 @@ summoning a lightning bolt has all the side effects of natural lightning
 * Categories: `CREATIVE`  
   
 ## superSecretSetting
-Gbhs sgnf sadsgras fhskdpri!  
+Gbhs sgnf sadsgras fhskdpri!!!  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
