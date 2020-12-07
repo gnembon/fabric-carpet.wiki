@@ -523,7 +523,7 @@ Rotates block anti-clockwise if possible
 Scarpet script from world files will autoload on server/world start   
 if /script is enabled  
 * Type: `boolean`  
-* Default value: `false`  
+* Default value: `true`  
 * Required options: `true`, `false`  
 * Categories: `SCARPET`  
   
