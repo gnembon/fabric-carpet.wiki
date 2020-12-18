@@ -42,3 +42,16 @@ https://github.com/replaceitem/carpet-discarpet
 Adds various functions to scarpet
 
 https://github.com/replaceitem/scarpet-additions
+
+
+## XpBeacons
+Experience-based amplitude on beacon status effects.
+
+https://github.com/FracturedCode/XpBeacons
+
+
+## FractalCarpetAddons
+A Minecraft Carpet extension made for FractalSMP
+
+https://github.com/FracturedCode/FractalCarpetAddon (1.15.x)
+https://github.com/DragonEggBedrockBreaking/FractalCarpetAddon (1.16.x)
