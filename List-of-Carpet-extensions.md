@@ -50,9 +50,7 @@ Experience-based amplitude on beacon status effects.
 https://github.com/FracturedCode/XpBeacons
 
 
-## FractalCarpetAddons
-A Minecraft Carpet extension made for FractalSMP
+## AlephCarpet
+A Minecraft Carpet extension made for AlephSMP
 
-https://github.com/FracturedCode/FractalCarpetAddon (1.15.x)
-
-https://github.com/DragonEggBedrockBreaking/FractalCarpetAddon (1.16.x)
+https://github.com/AlephSMP/Aleph-Carpet
