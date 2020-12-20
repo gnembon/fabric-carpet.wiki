@@ -2,7 +2,7 @@
 
 ### The Scarpet repo
 
-Before you install any apps in your world(s), you need to actually have apps. You can check the [Scarpet repository](https://github.com/gnembon/scarpet) for apps which you might be interested in. If you know a little bit about Scarpet the apps in the repo are pretty self-explanatory, some of them are even featured in [videos](https://youtube.com/playlist?list=PLAMmEWZKDdq4CpHhf3As5mPsA4O07eiHp) showcasing things you can do with Scarpet where he explains how each app works.
+Before you install any apps in your world(s), you need to actually have apps. You can check the [Scarpet repository](https://github.com/gnembon/scarpet) for apps which you might be interested in. If you know a little bit about Scarpet the apps in the repo are pretty self-explanatory, some of them are even featured in [videos](https://youtube.com/playlist?list=PLAMmEWZKDdq4CpHhf3As5mPsA4O07eiHp) showcasing things you can do with Scarpet where gnembon explains how his apps work.
 
 ### Writing your own stuff
 
