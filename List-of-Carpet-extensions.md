@@ -54,3 +54,9 @@ https://github.com/FracturedCode/XpBeacons
 A Minecraft Carpet extension made for AlephSMP
 
 https://github.com/AlephSMP/Aleph-Carpet
+
+
+## lunaar-carpet-addons
+Stuff for the Lunaar server
+
+https://github.com/Copetan/lunaar-carpet-addons
