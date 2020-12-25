@@ -50,7 +50,3 @@ And... that's it for the file shenanigans. Now we need to configure stuff within
 ### 4. Making some apps available in all singleplayer worlds
 
 If you want to be able to load some apps from any of your singleplayer worlds, you can also place them in `%appdata%\.minecraft\config\carpet\scripts`. Those won't be autoloaded, but you can still load and unload them from anywhere. If you try to load an app that is in both `scripts` folders, Carpet will always prefer the one in the world's folder than the one in the global folder.
-
-## App and world shenanigans
-
-This part is specific to the kind of app you wrote. If you're working with apps, chances are you've worked with datapacks. They're pretty similar in functionality, and like datapacks, you can have apps that are loaded every time your world is loaded/server is restarted, and apps which run every tick. And no, making a datapack with a .mcfunction that runs a script via `/script run <script>` is not the way to do this. Sorry.
