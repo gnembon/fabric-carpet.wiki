@@ -4,8 +4,23 @@
 
 Before you install any apps in your world(s), you need to actually have apps. You can check the [Scarpet repository](https://github.com/gnembon/scarpet) for apps which you might be interested in. If you know a little bit about Scarpet the apps in the repo are pretty self-explanatory, some of them are even featured in [videos](https://youtube.com/playlist?list=PLAMmEWZKDdq4CpHhf3As5mPsA4O07eiHp) showcasing things you can do with Scarpet where gnembon explains how his apps work.
 
+### Loading apps
+
+This is easy. For most apps and in default settings, if you plop them into the world's `scripts` folder, they will just load automatically. However that 
+behaviour can be customized per app, by setting its 'stay_loaded' option in the config to `false`, or globally in the world by setting `/carpet scriptAutoload false`. This is pretty straightforward to do; at the beginning of your app, add the following line of code, and app will be unloaded right after starts with the world:
+
+```py
+__config() -> {'stay_loaded' -> false};
+```
+
+Now the apps with that `__config()` modified will not stay loaded, meaning we have to manually load them every time we enter the world or start the server. For the details on this check the [docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/api/ScriptCommand.md#script-loadunload-app-global) or watch [the bit of this video](https://youtu.be/g7Ku73ElDBs?t=1172) where gnembon explains `__config()` too (note that the initial behaviours of 'stay_loaded' and 'scriptsAutoload' were reversed).
+
+In these cases, and also with scripts that are located in the minecraft instance shared config space (`.minecraft/config/carpet/scripts`), you can load them individually by typing
+`/script load <app name>` and replace `<app name>` with the name of the `.sc` file app you wanna load, and voila! Beware, however, that `<app name>` can't contain any spaces in it. Due to how the minecraft command system works, separating things in the command line with spaces makes the game think that each part separated by strings is a different argument. So if your app's name is 'my app', when you type `/script load my app` the game will interpret this as `/script load my` with an extra argument `app`, and will give you an error. Loading your app even works if you edit the app; after you save the changes, you can just type the command `/script load <app name>` again and your changes will be visible. Alternatively, you can just type `/reload' to reload all apps, datapacks and vanilla resources. The only problem is, you'll have to do this every time you enter the world/restart your server.
+
 ### Writing your own stuff
 
+While you can just grab ready apps from the scarpet app store and plop them directly in your world, you may decide to first tweak the existing apps to your needs, or maybe write something on your own - great choice.
 Currently there is Scarpet editor support for Notepad++, Intellij IDEA keyword sets, and Vscode Autocompletion, but if more are added you can find them all [here](https://github.com/gnembon/scarpet#editor-support); go ahead and grab the one specific to your favourite editor and get writing!
 
 You have all the docs [here](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/Documentation.md).
@@ -39,17 +54,3 @@ If you want to be able to load some apps from any of your singleplayer worlds, y
 ## App and world shenanigans
 
 This part is specific to the kind of app you wrote. If you're working with apps, chances are you've worked with datapacks. They're pretty similar in functionality, and like datapacks, you can have apps that are loaded every time your world is loaded/server is restarted, and apps which run every tick. And no, making a datapack with a .mcfunction that runs a script via `/script run <script>` is not the way to do this. Sorry.
-
-### Loading apps
-
-This is easy. For most apps and in default settings, if you plop them into the world's `scripts` folder, they will just load automatically. However that 
-behaviour can be customized per app, by setting its 'stay_loaded' option in the config to `false`, or globally in the world by setting `/carpet scriptAutoload false`. This is pretty straightforward to do; at the beginning of your app, add the following line of code, and app will be unloaded right after starts with the world:
-
-```py
-__config() -> {'stay_loaded' -> false};
-```
-
-Now the apps with that `__config()` modified will not stay loaded, meaning we have to manually load them every time we enter the world or start the server. For the details on this check the [docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/api/ScriptCommand.md#script-loadunload-app-global) or watch [the bit of this video](https://youtu.be/g7Ku73ElDBs?t=1172) where gnembon explains `__config()` too (note that the initial behaviours of 'stay_loaded' and 'scriptsAutoload' were reversed).
-
-In these cases, and also with scripts that are located in the minecraft instance shared config space (`.minecraft/config/carpet/scripts`), you can load them individually by typing
-`/script load <app name>` and replace `<app name>` with the name of the `.sc` file app you wanna load, and voila! Beware, however, that `<app name>` can't contain any spaces in it. Due to how the minecraft command system works, separating things in the command line with spaces makes the game think that each part separated by strings is a different argument. So if your app's name is 'my app', when you type `/script load my app` the game will interpret this as `/script load my` with an extra argument `app`, and will give you an error. Loading your app even works if you edit the app; after you save the changes, you can just type the command `/script load <app name>` again and your changes will be visible. Alternatively, you can just type `/reload' to reload all apps, datapacks and vanilla resources. The only problem is, you'll have to do this every time you enter the world/restart your server.
