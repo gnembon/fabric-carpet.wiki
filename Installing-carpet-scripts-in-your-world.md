@@ -6,7 +6,7 @@ Before you install any apps in your world(s), you need to actually have apps. Yo
 
 ### Loading apps
 
-This is easy. For most apps and in default settings, if you plop them into the world's `scripts` folder, they will just load automatically. However that 
+This is easy. For most apps and in default settings, if you plop them into the world's `scripts` folder, they will just load automatically (see [File shenanigans](https://github.com/gnembon/fabric-carpet/wiki/Installing-carpet-scripts-in-your-world#file-shenanigans) below). However that 
 behaviour can be customized per app, by setting its 'stay_loaded' option in the config to `false`, or globally in the world by setting `/carpet scriptAutoload false`. This is pretty straightforward to do; at the beginning of your app, add the following line of code, and app will be unloaded right after starts with the world:
 
 ```py
@@ -49,4 +49,4 @@ And... that's it for the file shenanigans. Now we need to configure stuff within
 
 ### 4. Making some apps available in all singleplayer worlds
 
-If you want to be able to load some apps from any of your singleplayer worlds, you can also place them in `%appdata%\.minecraft\config\carpet\scripts`. Those won't be autoloaded, but you can still load and unload them from anywhere. If you try to load an app that is in both `scripts` folders, Carpet will always prefer the one in the world's folder than the one in the global folder.
+If you want to be able to load some apps from any of your singleplayer worlds, you can also place them in `%appdata%\.minecraft\config\carpet\scripts`. Those won't be autoloaded, but you can still load and unload them from anywhere using `/script load <app>` command. If you try to load an app that is in both `scripts` folders, Carpet will always prefer the one in the world's folder than the one in the global folder.
