@@ -1,7 +1,7 @@
 # Carpet Configuration
 
 ## Everything Carpet is disabled by default
-A Carpet server will function exactly the same as a vanilla by default. Your saved game data will also never be altered in a way that makes it incompatible with the vanilla game. This makes Carpet a great solution for players who might only want a single feature like enabling single player sleeping. And the best part is if if you don't need that feature anymore, you go back to the vanilla client at any time.
+A Carpet server will function exactly the same as a vanilla by default. Your saved game data will also never be altered in a way that makes it incompatible with the vanilla game. This makes Carpet a great solution for players who might only want a single feature like enabling single player sleeping. And the best part is if you don't need that feature anymore, you go back to the vanilla client at any time.
 
 ## Explore Carpet features in game
 You will need OP to access all the /carpet functions. With OP permissions type /carpet to get started. You can click the colored text in the chat history to explore different categories, features, settings, etc. Changes to Carpet settings are not permanent by default and will be lost at the next server restart or shutdown.
