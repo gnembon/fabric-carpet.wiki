@@ -380,6 +380,15 @@ You may still get visibly broken leash links on the client side, but server side
 * Required options: `true`, `false`  
 * Categories: `BUGFIX`  
   
+## lightEngineMaxBatchSize
+Changes maximum light tasks batch size  
+Allows for a higher light suppression tolerance  
+setting it to 5 - Default limit defined by the game  
+* Type: `int`  
+* Default value: `5`  
+* Suggested options: `5`, `50`, `100`, `200`  
+* Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
+  
 ## maxEntityCollisions
 Customizable maximal entity collision limits, 0 for no limits  
 * Type: `int`  
