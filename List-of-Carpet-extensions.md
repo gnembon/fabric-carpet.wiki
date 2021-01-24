@@ -61,7 +61,7 @@ Stuff for the Lunaar server
 
 https://github.com/Copetan/lunaar-carpet-addons
 
-## Scarpet Os utils
+## Scarpet Os Utils
 Utility functions to run commands on the host os.
 
 https://github.com/obp3ter/scarpet-os-utils
