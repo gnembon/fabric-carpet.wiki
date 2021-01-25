@@ -4,7 +4,7 @@ Carpet offers two different methods to automate the sometimes tedious task of cr
 
 This implementation by Skyrising makes it so that when a hopper or dropper points into a crafting table, it treats it as any other container and inputs items into it, with the exception that only one item can be put into each slot automatically (the behavior with player interaction is preserved). Any result of a crafting recipe can be sucked out of the table with a hopper under it. 
 
-See this video [TODO: insert link!] for a brief explanation and showcase. This is the more used of the two automatic crafting methods described here.
+See [this](https://youtu.be/vmMi5tVmisE) video showcase and [this one](https://www.youtube.com/watch?v=DxKmRhi0coc) for a more complete and lengthy one, including some cool tutorials. This is the more used of the two automatic crafting methods described here.
 
 ### Features
 * Hopper/dropper support for pushing items in and taking stuff out.
@@ -18,7 +18,7 @@ Because of some compatibility issues, the autoCraftingTable mod is it's own sepa
 
 This implementation by Gnembon turns a dropper facing into a crafting table into a _crafting dropper_. A crafting dropper, when powered, will try to craft an item out of the shape it has in it's inventory and spawn it inside the crafting table, where it will glitch out in a random direction. A crafting dropper behaves different from a regular dropper in two regards: hoppers put one item in each slot, instead of stacking them, and comparators read the fill level as percentage of slots with items, not percentage of actual container capacity filled.
 
-See [this](https://youtu.be/bwnmFF6LYSo) video for a (no so) brief explanation and showcase of how this works.
+See [this](https://youtu.be/tusof2FvNtA) video for a very brief showcase of features and [this one](https://youtu.be/bwnmFF6LYSo) for a more complete and talky one.
 
 ### Features
 * Crafting table remains completely vanilla. Some may think it enables sucking items out it with a hopper, but in reality, items are just spawned inside the table and instantly sucked in by hoppers under it, much like honey bottles and honeycomb from a beehive or nest.
