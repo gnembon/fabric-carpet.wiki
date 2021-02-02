@@ -3,11 +3,13 @@ More whacky and crazy features, that feel less 'vanilla', but for sure are worth
 
 https://github.com/gnembon/carpet-extra
 
+
 ## carpet-autoCraftingTable
 
 Due to compatibility issues with vanilla and other mods, download auto crafting table by Skyrising as a separate add-on to carpet
 
 https://github.com/gnembon/carpet-autoCraftingTable
+
 
 ## skyblock
 
@@ -19,18 +21,28 @@ https://github.com/skyrising/skyblock/releases/tag/v1.1-fc (1.15.x)
 
 https://github.com/skyrising/skyblock/releases/tag/v1.0-fc (1.14.4)
 
+
+## skyblock fork
+Minecraft mod for empty world generation and new ways to get certain items. Fork of the mod above.
+
+https://github.com/jsorrell/skyblock
+
+
 ## Carpet-TIS-Addition
 carpet extension mod developed by TIS Trinity Union server.
 
 https://github.com/TISUnion/Carpet-TIS-Addition
 
+
 ## carpet-addons
 https://github.com/whoImT/carpet-addons
+
 
 ## minitweaks
 Some small game mechanic changes, mainly for survival
 
 https://github.com/manyrandomthings/minitweaks
+
 
 ## Discarpet
 Adds discord bot functions to scarpet
@@ -61,7 +73,18 @@ Stuff for the Lunaar server
 
 https://github.com/Copetan/lunaar-carpet-addons
 
+
 ## Scarpet Os Utils
 Utility functions to run commands on the host os.
 
 https://github.com/obp3ter/scarpet-os-utils
+
+
+## Ivan Carpet Addition
+https://github.com/Ivan-YFw/Ivan-Carpet-Addition/
+
+
+## totos-carpet-tweaks
+Adds a few QoL changes to the survival experience 
+
+https://github.com/totorewa/totos-carpet-tweaks
