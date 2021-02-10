@@ -577,6 +577,40 @@ To move them around between inventories, use shift click to move entire stacks
 * Required options: `true`, `false`  
 * Categories: `SURVIVAL`, `FEATURE`  
   
+## structureBlockIgnored
+Changes the block ignored by the Structure Block  
+* Type: `String`  
+* Default value: `minecraft:structure_void`  
+* Suggested options: `minecraft:structure_void`, `minecraft:air`  
+* Categories: `CREATIVE`  
+  
+## structureBlockLimit
+Customizable structure block limit of each axis  
+WARNING: Needs to be permanent for correct loading.  
+Setting 'structureBlockIgnored' to air is recommended  
+when saving massive structures.  
+Required on client of player editing the Structure Block.  
+'structureBlockOutlineDistance' may be required for  
+correct rendering of long structures.  
+* Type: `int`  
+* Default value: `48`  
+* Suggested options: `48`, `96`, `192`, `256`  
+* Categories: `CREATIVE`, `CLIENT`  
+* Additional notes:  
+  * You have to choose a value greater or equal to 48  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
+## structureBlockOutlineDistance
+Customizable Structure Block outline render distance  
+Required on client to work properly  
+* Type: `double`  
+* Default value: `96.0`  
+* Suggested options: `96`, `192`, `2048`  
+* Categories: `CREATIVE`, `CLIENT`  
+* Additional notes:  
+  * Must be a positive number  
+  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
+  
 ## summonNaturalLightning
 summoning a lightning bolt has all the side effects of natural lightning  
 * Type: `boolean`  
