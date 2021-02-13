@@ -88,3 +88,8 @@ https://github.com/Ivan-YFw/Ivan-Carpet-Addition/
 Adds a few QoL changes to the survival experience 
 
 https://github.com/totorewa/totos-carpet-tweaks
+
+## lunaar-carpet-addons
+Stuff for the RedCraft server
+
+https://github.com/MultiCoreNetwork/carpet-redcraft-addons
