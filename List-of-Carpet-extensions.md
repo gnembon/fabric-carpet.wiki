@@ -93,8 +93,3 @@ https://github.com/totorewa/totos-carpet-tweaks
 Stuff for the RedCraft server
 
 https://github.com/MultiCoreNetwork/carpet-redcraft-addons
-
-## Scarpet OS additions
-Some scarpet extensions which allow to run system functions and commands outside the server
-
-https://github.com/obp3ter/scarpet-os-utils
