@@ -595,10 +595,9 @@ correct rendering of long structures.
 * Type: `int`  
 * Default value: `48`  
 * Suggested options: `48`, `96`, `192`, `256`  
-* Categories: `CREATIVE`, `CLIENT`  
+* Categories: `CREATIVE`  
 * Additional notes:  
   * You have to choose a value greater or equal to 48  
-  * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
 ## structureBlockOutlineDistance
 Customizable Structure Block outline render distance  
