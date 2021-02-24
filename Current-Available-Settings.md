@@ -389,6 +389,15 @@ setting it to 5 - Default limit defined by the game
 * Suggested options: `5`, `50`, `100`, `200`  
 * Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
+## lightningKillsDropsFix
+Lightning kills the items that drop when lightning kills an entity  
+Setting to true will prevent lightning from killing drops  
+Fixes [MC-206922](https://bugs.mojang.com/browse/MC-206922).  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `BUGFIX`  
+  
 ## maxEntityCollisions
 Customizable maximal entity collision limits, 0 for no limits  
 * Type: `int`  
