@@ -12,7 +12,7 @@ See [this video](https://youtu.be/vmMi5tVmisE) and [this video](https://www.yout
 * Comparator support: it reads the fill level of the 9 slots used for crafting and ignores the output slot.
 
 ### How to add autoCraftingTable
-Because of some compatibility issues, the autoCraftingTable mod is it's own separate carpet add-on. [Download the mod here](https://github.com/gnembon/carpet-autoCraftingTable) and throw it into the mods folder. Make sure to also have the Carpet mod for the same version in there. Once in the game, enable it with `/carpet autoCraftingTable true` and make sure to also set its default to true with `/carpet setDefault autoCraftingTable true`.
+Because of some compatibility issues, the autoCraftingTable mod is it's own separate carpet add-on. [Download the mod here](https://github.com/gnembon/carpet-autoCraftingTable/releases) and throw it into the mods folder. Make sure to also have the Carpet mod for the same version in there. Once in the game, enable it with `/carpet autoCraftingTable true` and make sure to also set its default to true with `/carpet setDefault autoCraftingTable true`.
 
 ## Auto Crafting Dropper
 
@@ -26,4 +26,4 @@ See [this video](https://youtu.be/tusof2FvNtA) for a very brief showcase of feat
 * When multiple recipes are stacked inside a single dropper, powering it will output one of the available ones, randomly.
 
 ### How to add autoCraftingDropper
-This carpet rule is part of Carpet Extra.  [Download the mod here](https://github.com/gnembon/carpet-extra/), throw it into your mods folder together with Carpet mod and enable it in-game with `/carpet autoCraftingDropper true`. Make sure to also set its default to true with `/carpet setDefault autoCraftingDropper true`.
+This carpet rule is part of Carpet Extra.  [Download the mod here](https://github.com/gnembon/carpet-extra/releases), throw it into your mods folder together with Carpet mod and enable it in-game with `/carpet autoCraftingDropper true`. Make sure to also set its default to true with `/carpet setDefault autoCraftingDropper true`.
