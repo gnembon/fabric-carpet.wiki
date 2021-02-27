@@ -93,3 +93,10 @@ https://github.com/totorewa/totos-carpet-tweaks
 Stuff for the RedCraft server
 
 https://github.com/MultiCoreNetwork/carpet-redcraft-addons
+
+## Fabric-Rug
+Even more features in Carpet Mod style, mostly for survival  
+Tested compatibility with carpet-extra, carpet-autoCraftingTable, Carpet-TIS-Addition, carpet-addons and minitweaks
+
+GitHub: https://github.com/RubixDev/fabric-rug  
+CurseForge: https://www.curseforge.com/minecraft/mc-mods/fabric-rug
