@@ -96,7 +96,7 @@ https://github.com/MultiCoreNetwork/carpet-redcraft-addons
 
 ## Fabric-Rug
 Even more features in Carpet Mod style, mostly for survival  
-Tested compatibility with carpet-extra, carpet-autoCraftingTable, Carpet-TIS-Addition, carpet-addons and minitweaks
+Tested compatibility with all the mods above
 
 GitHub: https://github.com/RubixDev/fabric-rug  
 CurseForge: https://www.curseforge.com/minecraft/mc-mods/fabric-rug
