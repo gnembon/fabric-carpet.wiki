@@ -99,4 +99,3 @@ Even more features in Carpet Mod style, mostly for survival
 Tested compatibility with all the mods above
 
 GitHub: https://github.com/RubixDev/fabric-rug  
-CurseForge: https://www.curseforge.com/minecraft/mc-mods/fabric-rug
