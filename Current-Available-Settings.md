@@ -134,15 +134,16 @@ An in-game scripting API for Scarpet programming language
 ## commandScriptACE
 Enables restrictions for arbitrary code execution with scarpet  
 Users that don't have this permission level  
-won't be able to load apps or /script run  
+won't be able to load apps or /script run.  
+It is also the permission level apps will  
+have when running commands with run()  
 * Type: `String`  
 * Default value: `ops`  
-* Suggested options: `true`, `false`, `ops`  
-* Categories: `COMMAND`, `SCARPET`  
+* Required options:   
+* Categories: `SCARPET`  
 * Additional notes:  
-  * Also controls permission level of commands executed via `run()`  
-  * It has an accompanying command  
   * Can be limited to 'ops' only, or a custom permission level  
+  * When changing the rule, you must at least have the permission level you are trying to give it  
   
 ## commandSpawn
 Enables /spawn command for spawn tracking  
@@ -456,6 +457,15 @@ Includes piglins, brutes, and a few hoglins
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `FEATURE`  
+  
+## pingPlayerListLimit
+Customizable server list ping (Multiplayer menu) playerlist sample limit  
+* Type: `int`  
+* Default value: `12`  
+* Suggested options: `0`, `12`, `20`, `40`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * Must be a positive number  
   
 ## placementRotationFix
 fixes block placement rotation issue when player rotates quickly while placing blocks  
