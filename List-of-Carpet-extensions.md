@@ -63,7 +63,7 @@ https://github.com/FracturedCode/XpBeacons
 
 
 ## AlephCarpet
-A Minecraft Carpet extension made for AlephSMP
+A Minecraft Carpet extension made for AlephSMP (has most of carpet-addons' features, therefore the mods currently conflict)
 
 https://github.com/AlephSMP/Aleph-Carpet
 
