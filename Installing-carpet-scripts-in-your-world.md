@@ -4,10 +4,13 @@
 
 Before you install any apps in your world(s), you need to actually have apps. You can check the [Scarpet repository](https://github.com/gnembon/scarpet) for apps which you might be interested in. If you know a little bit about Scarpet the apps in the repo are pretty self-explanatory, some of them are even featured in [videos](https://youtube.com/playlist?list=PLAMmEWZKDdq4CpHhf3As5mPsA4O07eiHp) showcasing things you can do with Scarpet where gnembon explains how his apps work.
 
-### Loading apps
+### Simple Loading
 
-This is easy. For most apps and in default settings, if you plop them into the world's `scripts` folder, they will just load automatically (see [File shenanigans](https://github.com/gnembon/fabric-carpet/wiki/Installing-carpet-scripts-in-your-world#file-shenanigans) below). However that 
-behaviour can be customized per app, by setting its 'stay_loaded' option in the config to `false`, or globally in the world by setting `/carpet scriptAutoload false`. This is pretty straightforward to do; at the beginning of your app, add the following line of code, and app will be unloaded right after starts with the world:
+For most apps and in default settings, if you plop them into the world's `scripts` folder, along with their optional data files, they will just load automatically (see [File shenanigans](https://github.com/gnembon/fabric-carpet/wiki/Installing-carpet-scripts-in-your-world#file-shenanigans) below)
+
+### Advanced Loading Options
+
+If you want to customize how apps are loaded, there are several things you can do. First, if you don't want an app to load automatically when world starts, you can do that by editing (creating) apps config by setting its 'stay_loaded' option to `false`, or globally in the world by setting `/carpet scriptAutoload false`. This is pretty straightforward to do; at the beginning of your app, add the following line of code, and app will be unloaded right after starts with the world:
 
 ```py
 __config() -> {'stay_loaded' -> false};
@@ -15,7 +18,9 @@ __config() -> {'stay_loaded' -> false};
 
 Now the apps with that `__config()` modified will not stay loaded, meaning we have to manually load them every time we enter the world or start the server. For the details on this check the [docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/api/ScriptCommand.md#script-loadunload-app-global) or watch [the bit of this video](https://youtu.be/g7Ku73ElDBs?t=1172) where gnembon explains `__config()` too (note that the initial behaviours of 'stay_loaded' and 'scriptsAutoload' were reversed).
 
-In these cases, and also with scripts that are located in the minecraft instance shared config space (`.minecraft/config/carpet/scripts`), you can load them individually by typing
+In case you want to share the app across multiple world files, you can place it in the shared mod config space in `.minecraft/config/carpet/scripts`. These apps will also not be loaded by default, and you need to load them manually. Note that if the app requires some data to be provided, all of these need to stay in the worlds `scripts` folder - shared config spaces is only to provide apps code between for worlds on a singleplayer. Worlds do not share the data.
+
+To manually load an app (in case its autoloading is disabled, or autoloading is disabled in the carpet, or the app is in the shared config space), you can load them individually by typing
 `/script load <app name>` and replace `<app name>` with the name of the `.sc` file app you wanna load, and voila! Beware, however, that `<app name>` can't contain any spaces in it. Due to how the minecraft command system works, separating things in the command line with spaces makes the game think that each part separated by strings is a different argument. So if your app's name is 'my app', when you type `/script load my app` the game will interpret this as `/script load my` with an extra argument `app`, and will give you an error. Loading your app even works if you edit the app; after you save the changes, you can just type the command `/script load <app name>` again and your changes will be visible. Alternatively, you can just type `/reload' to reload all apps, datapacks and vanilla resources. The only problem is, you'll have to do this every time you enter the world/restart your server.
 
 ### Writing your own stuff
@@ -49,4 +54,4 @@ And... that's it for the file shenanigans. Now we need to configure stuff within
 
 ### 4. Making some apps available in all singleplayer worlds
 
-If you want to be able to load some apps from any of your singleplayer worlds, you can also place them in `%appdata%\.minecraft\config\carpet\scripts`. Those won't be autoloaded, but you can still load and unload them from anywhere using `/script load <app>` command. If you try to load an app that is in both `scripts` folders, Carpet will always prefer the one in the world's folder than the one in the global folder.
+If you want to be able to load some apps from any of your singleplayer worlds, you can also place them in `%appdata%\.minecraft\config\carpet\scripts`. Those won't be autoloaded, but you can still load and unload them from anywhere using `/script load <app>` command. If you try to load an app that is in both `scripts` folders, Carpet will always prefer the one in the world's folder than the one in the global folder. Also if the app comes with data files it needs to function - these need to be added to the world's `scripts` folder and not stored in the config location.
