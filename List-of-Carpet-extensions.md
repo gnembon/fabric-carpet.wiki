@@ -62,12 +62,6 @@ Experience-based amplitude on beacon status effects.
 https://github.com/FracturedCode/XpBeacons
 
 
-## AlephCarpet
-A Minecraft Carpet extension made for AlephSMP (has most of carpet-addons' features, therefore the mods currently conflict)
-
-https://github.com/AlephSMP/Aleph-Carpet
-
-
 ## lunaar-carpet-addons
 Stuff for the Lunaar server
 
@@ -98,4 +92,10 @@ https://github.com/MultiCoreNetwork/carpet-redcraft-addons
 Even more features in Carpet Mod style, mostly for survival  
 Tested compatibility with all the mods above
 
-GitHub: https://github.com/RubixDev/fabric-rug  
+https://github.com/RubixDev/fabric-rug
+
+
+## FTL-TNT
+TNT optimized for large amounts in Cannons.
+
+https://github.com/DragonEggBedrockBreaking/FTL-TNT
