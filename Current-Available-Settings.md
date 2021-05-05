@@ -555,6 +555,20 @@ if /script is enabled
 * Required options: `true`, `false`  
 * Categories: `SCARPET`  
   
+## scriptsDebugging
+Enables scripts debugging messages in system log  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `SCARPET`  
+  
+## scriptsOptimization
+Enables scripts optimization  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `SCARPET`  
+  
 ## shulkerSpawningInEndCities
 Shulkers will respawn in end cities  
 * Type: `boolean`  
