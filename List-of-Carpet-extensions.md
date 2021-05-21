@@ -10,6 +10,11 @@ Due to compatibility issues with vanilla and other mods, download auto crafting 
 
 https://github.com/gnembon/carpet-autoCraftingTable
 
+## carpet-fixes
+Carpet extension containing a large majority of fixes for vanilla Minecraft bugs
+
+https://github.com/fxmorin/carpet-fixes
+
 
 ## skyblock
 
@@ -99,3 +104,9 @@ https://github.com/RubixDev/fabric-rug
 TNT optimized for large amounts in Cannons.
 
 https://github.com/DragonEggBedrockBreaking/FTL-TNT
+
+
+## Weird-Addons
+Carpet extension which adds a bunch of interesting but weird new features
+
+https://github.com/fxmorin/WeirdAddons
