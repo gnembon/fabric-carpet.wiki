@@ -1,4 +1,13 @@
 # Carpet Mod Settings
+## allowSpawningOfflinePlayers
+Spawn offline players in online mode if online-mode player with specified name does not exist  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  
 ## antiCheatDisabled
 Prevents players from rubberbanding when moving too fast  
 ... or being kicked out for 'flying'  
@@ -547,6 +556,18 @@ Rotates block anti-clockwise if possible
 * Required options: `true`, `false`  
 * Categories: `FEATURE`, `DISPENSER`  
   
+## scriptsAppStore
+Location of the online repository of scarpet apps  
+set to 'none' to disable.  
+Point to any github repo with scarpet apps  
+using <user>/<repo>/contents/<path...>  
+* Type: `String`  
+* Default value: `gnembon/scarpet/contents/programs`  
+* Required options:   
+* Categories: `SCARPET`  
+* Additional notes:  
+  * Appstore link should point to a valid github repository  
+  
 ## scriptsAutoload
 Scarpet script from world files will autoload on server/world start   
 if /script is enabled  
@@ -681,6 +702,17 @@ Set to -1 for default behavior
 * Additional notes:  
   * optimizedTNT must be enabled  
   * Cannot be negative, except for -1  
+  
+## updateSuppressionBlock
+Placing an activator rail on top of a barrier block will update suppress when the rail turns off.  
+Entering an integer will make the update suppression block auto-reset  
+Integer entered is the delay in ticks for it to reset  
+* Type: `String`  
+* Default value: `false`  
+* Suggested options: `false`, `true`, `1`, `6`  
+* Categories: `CREATIVE`, `EXTRAS`  
+* Additional notes:  
+  * Cannot be negative, can be true, false, or # > 0  
   
 ## viewDistance
 Changes the view distance of the server.  
