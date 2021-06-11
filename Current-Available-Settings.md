@@ -453,7 +453,7 @@ TNT causes less lag when exploding in the same spot and in liquids
 * Categories: `TNT`  
   
 ## persistentParrots
-Parrots don't get of your shoulders until you receive proper damage  
+Parrots don't get off your shoulders until you receive proper damage  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
