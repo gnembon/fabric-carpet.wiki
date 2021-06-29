@@ -148,7 +148,6 @@ It is also the permission level apps will
 have when running commands with run()  
 * Type: `String`  
 * Default value: `ops`  
-* Required options:   
 * Categories: `SCARPET`  
 * Additional notes:  
   * Can be limited to 'ops' only, or a custom permission level  
@@ -194,7 +193,6 @@ having it set on the decicated server has no effect
 but this also means it will work on vanilla servers as well  
 * Type: `double`  
 * Default value: `0.09`  
-* Required options:   
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
   * Must be between 0 and 1  
@@ -207,7 +205,6 @@ having it set on the decicated server has no effect
 but this also means it will work on vanilla servers as well  
 * Type: `double`  
 * Default value: `1.0`  
-* Required options:   
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
   * Must be a positive number  
@@ -278,6 +275,16 @@ Mobs spawned follow range
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`  
+  
+## fastRedstoneDust
+Lag optimizations for redstone dust  
+by Theosib  
+.. also fixes some locational behaviours or vanilla redstone MC-11193  
+so behaviour of locational vanilla contraptions is not guaranteed  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
 ## fillLimit
 Customizable fill/clone volume limit  
@@ -453,7 +460,7 @@ TNT causes less lag when exploding in the same spot and in liquids
 * Categories: `TNT`  
   
 ## persistentParrots
-Parrots don't get off your shoulders until you receive proper damage  
+Parrots don't get of your shoulders until you receive proper damage  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
@@ -563,7 +570,6 @@ Point to any github repo with scarpet apps
 using <user>/<repo>/contents/<path...>  
 * Type: `String`  
 * Default value: `gnembon/scarpet/contents/programs`  
-* Required options:   
 * Categories: `SCARPET`  
 * Additional notes:  
   * Appstore link should point to a valid github repository  
