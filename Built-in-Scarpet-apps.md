@@ -35,14 +35,14 @@ It comes with `/ai_tracker` command
 
 - `/ai_tracker clear`: This will clear all displays, including labels and lines, etc.
 - `/ai_tracker update_frequency <ticks>`: This changes the number of times per tick that updates to the shapes are sent
-  to the player. Default (and recommended) setting is once evry 20 ticks, but you can change it with this command.
+  to the player. Default (and recommended) setting is once every 20 ticks, but you can change it with this command.
 - `/ai_tracker transparency <alpha>`: This changes the transparency of displays.
 
 ### Camera app (`camera.sc`)
 
 #### Description
 
-This is a scarpet app which allows you to create a path and move along it. You cna do this in any gamemode, so you can
+This is a scarpet app which allows you to create a path and move along it. You can do this in any gamemode, so you can
 even use it to interact with the world. The idea is to make timelapse recordings more spectacular.
 
 #### Available commands:
