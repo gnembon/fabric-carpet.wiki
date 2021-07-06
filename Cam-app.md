@@ -1,6 +1,10 @@
 Since [Carpet 1.4 release for 1.16](https://github.com/gnembon/fabric-carpet/releases), the command to switch between spectator and survival mode (`commandCameraMode`, aka `/s` and `/c`) has been [removed in favour](https://discord.com/channels/211786369951989762/573613501164159016/710168639315247149) of the vanilla gamemode switcher and a Scarpet app (by gnembon). The app is called [cam.sc](https://github.com/gnembon/scarpet/blob/master/programs/survival/cam.sc), and once loaded, you can just type `/cam` to toggle between gamemodes. If "cam" is too long for you, just rename the file to whatever command you want. Maybe `/c`, like the old command?
 
 ## Quick install
+### Carpet 1.4.38 and above
+Download the app by running the command `/script download survival/cam.sc` to automatically download the script from the app store to your world.
+
+### Carpet 1.4.37 and below
 To get the app, go to [cam's entry in the scarpet repo](https://github.com/gnembon/scarpet/blob/master/programs/survival/cam.sc), click the `raw` button on the right and then `Right click > Save as...`. Then place the app in your world's scripts folder (located at `[worldname]/scripts/`). For the command to always be available in the world, make sure to set the rule `scriptsAutoload` to `true` (with `/carpet setDefault scriptsAutoload true`)
 
 ## Customizing
