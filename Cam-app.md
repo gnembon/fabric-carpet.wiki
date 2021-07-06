@@ -2,10 +2,10 @@ Since [Carpet 1.4 release for 1.16](https://github.com/gnembon/fabric-carpet/rel
 
 ## Quick install
 ### Carpet 1.4.38 and above
-Download the app by running the command `/script download survival/cam.sc` to automatically download the script from the app store to your world.
+Download the app by running the command `/script download survival/cam.sc` to automatically download the script from the app store to your world. If you then want to customize the app as [described below](##Customizing), go into `.minecraft/saves/[worldname]/scripts/` and open `cam.sc`with any text editor of your liking.
 
 ### Carpet 1.4.37 and below
-To get the app, go to [cam's entry in the scarpet repo](https://github.com/gnembon/scarpet/blob/master/programs/survival/cam.sc), click the `raw` button on the right and then `Right click > Save as...`. Then place the app in your world's scripts folder (located at `[worldname]/scripts/`). For the command to always be available in the world, make sure to set the rule `scriptsAutoload` to `true` (with `/carpet setDefault scriptsAutoload true`)
+To get the app, go to [cam's entry in the scarpet repo](https://github.com/gnembon/scarpet/blob/master/programs/survival/cam.sc), click the `raw` button on the right and then `Right click > Save as...`. Then place the app in your world's scripts folder (located at `.minecraft/saves/[worldname]/scripts/`). For the command to always be available in the world, make sure to set the rule `scriptsAutoload` to `true` (with `/carpet setDefault scriptsAutoload true`)
 
 ## Customizing
 The main advantage of the Scarpet script over the old carpet rule is that the app is fully customizable. By default, it functions as a "fair camera mode", meaning it can't be used to escape death or danger. However, it can be customized to suit your needs: you can remove checks or add your own! Find them below:
