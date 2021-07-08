@@ -93,11 +93,10 @@ Stuff for the RedCraft server
 
 https://github.com/MultiCoreNetwork/carpet-redcraft-addons
 
-## Fabric-Rug
-Even more features in Carpet Mod style, mostly for survival  
-Tested compatibility with all the mods above
+## Rug
+Even more features in Carpet Mod style, mostly for survival
 
-https://github.com/RubixDev/fabric-rug
+https://github.com/RubixDev/Rug
 
 
 ## FTL-TNT
