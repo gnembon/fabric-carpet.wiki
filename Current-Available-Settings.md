@@ -148,6 +148,7 @@ It is also the permission level apps will
 have when running commands with run()  
 * Type: `String`  
 * Default value: `ops`  
+* Required options: `ops`, `0`, `1`, `2`, `3`, `4`  
 * Categories: `SCARPET`  
 * Additional notes:  
   * Can be limited to 'ops' only, or a custom permission level  
@@ -438,6 +439,15 @@ Glass can be broken faster with pickaxes
 * Required options: `true`, `false`  
 * Categories: `SURVIVAL`  
   
+## movableAmethyst
+Allows Budding Amethyst blocks to be moved  
+Allow for them to be moved by pistons  
+as well as adds extra drop when mining with silk touch pickaxe  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
 ## movableBlockEntities
 Pistons can push block entities, like hoppers, chests etc.  
 * Type: `boolean`  
@@ -445,19 +455,19 @@ Pistons can push block entities, like hoppers, chests etc.
 * Required options: `true`, `false`  
 * Categories: `EXPERIMENTAL`, `FEATURE`  
   
-## onePlayerSleeping
-One player is required on the server to cause night to pass  
-* Type: `boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `SURVIVAL`  
-  
 ## optimizedTNT
 TNT causes less lag when exploding in the same spot and in liquids  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `TNT`  
+  
+## perfPermissionLevel
+Required permission level for /perf command  
+* Type: `int`  
+* Default value: `4`  
+* Required options: `2`, `4`  
+* Categories: `CREATIVE`  
   
 ## persistentParrots
 Parrots don't get of your shoulders until you receive proper damage  
@@ -548,6 +558,14 @@ Coral structures will grow with bonemeal from coral plants
 * Required options: `true`, `false`  
 * Categories: `FEATURE`  
   
+## renewableDeepslate
+Lava and water generate deepslate and cobbled deepslate instead below Y16  
+This rule may change Y value to 0 with 1.18  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `FEATURE`  
+  
 ## renewableSponges
 Guardians turn into Elder Guardian when struck by lightning  
 * Type: `boolean`  
@@ -631,7 +649,7 @@ setting it to 0 - disables spawn chunks
   
 ## stackableShulkerBoxes
 Empty shulker boxes can stack to 64 when dropped on the ground  
-To move them around between inventories, use shift click to move entire stacks  
+.. or when manipulated inside the inventories  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
@@ -662,8 +680,8 @@ correct rendering of long structures.
 ## structureBlockOutlineDistance
 Customizable Structure Block outline render distance  
 Required on client to work properly  
-* Type: `double`  
-* Default value: `96.0`  
+* Type: `int`  
+* Default value: `96`  
 * Suggested options: `96`, `192`, `2048`  
 * Categories: `CREATIVE`, `CLIENT`  
 * Additional notes:  
