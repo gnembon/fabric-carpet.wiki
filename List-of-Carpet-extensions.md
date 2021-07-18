@@ -98,13 +98,6 @@ Even more features in Carpet Mod style, mostly for survival
 
 https://github.com/RubixDev/Rug
 
-
-## FTL-TNT
-TNT optimized for large amounts in Cannons.
-
-https://github.com/DragonEggBedrockBreaking/FTL-TNT
-
-
 ## Weird-Addons
 Carpet extension which adds a bunch of interesting but weird new features
 
