@@ -62,16 +62,16 @@ Scarpet currently has support for the following editors:
  - documented how to setup scarpet markers as armorstand type markers
  - Officially supported new map and list constructor syntax. You have 1.4.0 and are missing `{}` and `[]` - don't worry - it works in 1.4 as well, it is just not documented. Previous functional notation (using `m()` and `l()` ) is fully supported and the 'proper' way to do it.
  - `->` operator in map constructor context now returns a tuple of its arguments. To construct a set of functions, you would have to add them one by one now, as `->` will be creating pairs, not defining functions
-Previously:
-```
-__config() -> m( l('stay_loaded', true) );
-global_precious_blocks = l('dirt', 'stone');
-```
-Now, this would also work:
-```
-__config() -> { 'stay_loaded' -> true };
-global_precious_blocks = ['dirt', 'stone'];
-```
+    Previously:
+    ```js
+    __config() -> m( l('stay_loaded', true) );
+    global_precious_blocks = l('dirt', 'stone');
+    ```
+    Now, this would also work:
+    ```js
+    __config() -> { 'stay_loaded' -> true };
+    global_precious_blocks = ['dirt', 'stone'];
+    ```
  - fixed lighting issues when resetting chunks with `reset_chunk`. Now it all resets properly. Thanks to PhiPro
  - added persistence (`query `and `modify`) to the entity API
  - `without_updates` and `in_dimension` should now be thread safe
