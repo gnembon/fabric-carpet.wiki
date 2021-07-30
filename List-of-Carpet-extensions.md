@@ -72,6 +72,10 @@ Stuff for the Lunaar server
 
 https://github.com/Copetan/lunaar-carpet-addons
 
+## litetech-additions
+Additions for the LiteTech server
+
+https://github.com/LiteTechMC/litetech-additions
 
 ## Scarpet Os Utils
 Utility functions to run commands on the host os.
