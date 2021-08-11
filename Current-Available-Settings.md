@@ -553,9 +553,10 @@ Nether basalt generator without soul sand below
   
 ## renewableCoral
 Coral structures will grow with bonemeal from coral plants  
-* Type: `boolean`  
+Expanded also allows growing from coral fans for sustainable farming outside of warm oceans  
+* Type: `RenewableCoralMode`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Required options: `false`, `expanded`, `true`  
 * Categories: `FEATURE`  
   
 ## renewableDeepslate
