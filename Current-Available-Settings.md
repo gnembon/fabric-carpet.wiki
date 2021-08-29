@@ -470,7 +470,7 @@ Required permission level for /perf command
 * Categories: `CREATIVE`  
   
 ## persistentParrots
-Parrots don't get of your shoulders until you receive proper damage  
+Parrots don't get off of your shoulders until you receive proper damage  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
