@@ -106,3 +106,8 @@ https://github.com/RubixDev/Rug
 Carpet extension which adds a bunch of interesting but weird new features
 
 https://github.com/fxmorin/WeirdAddons
+
+## EssentialAddoons
+Fabric Carpet extension that adds things from the Spigot plugin Essentials, or other features that might be needed.
+
+https://github.com/Super-Santa/EssentialAddons
