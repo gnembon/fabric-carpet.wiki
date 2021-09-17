@@ -107,7 +107,12 @@ Carpet extension which adds a bunch of interesting but weird new features
 
 https://github.com/fxmorin/WeirdAddons
 
-## EssentialAddoons
+## EssentialAddons
 Fabric Carpet extension that adds things from the Spigot plugin Essentials, or other features that might be needed.
 
 https://github.com/Super-Santa/EssentialAddons
+
+## JankAddons
+Fabric carpet extension that adds features which are missing from the original carpet and existing extensions.
+
+https://github.com/Crec0/JankAddons
