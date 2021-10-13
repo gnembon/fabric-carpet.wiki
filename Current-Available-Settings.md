@@ -416,6 +416,13 @@ Fixes [MC-206922](https://bugs.mojang.com/browse/MC-206922).
 * Required options: `true`, `false`  
 * Categories: `BUGFIX`  
   
+## liquidDamageDisabled
+Disables breaking of blocks caused by flowing liquids  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
+  
 ## maxEntityCollisions
 Customizable maximal entity collision limits, 0 for no limits  
 * Type: `int`  
