@@ -116,3 +116,8 @@ https://github.com/Super-Santa/EssentialAddons
 Fabric carpet extension that adds features which are missing from the original carpet and existing extensions.
 
 https://github.com/Crec0/JankAddons
+
+## Intricarpet
+Fabric Carpet extension that adds many features useful for TNT cannons, as well as other random helpful additions.
+
+https://github.com/lntricate1/intricarpet
