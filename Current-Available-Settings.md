@@ -746,6 +746,13 @@ Integer entered is the delay in ticks for it to reset
 * Additional notes:  
   * Cannot be negative, can be true, false, or # > 0  
   
+## updateSuppressionCrashFix
+Fixes update suppression causing server crashes.  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `BUGFIX`  
+  
 ## viewDistance
 Changes the view distance of the server.  
 Set to 0 to not override the value in server settings.  
