@@ -121,3 +121,8 @@ https://github.com/Crec0/JankAddons
 Fabric Carpet extension that adds many features useful for TNT cannons, as well as other random helpful additions.
 
 https://github.com/lntricate1/intricarpet
+
+## plusls-carpet-addition
+Fabric Carpet extension that adds sync protocols, as well as some features for survival.
+
+https://github.com/plusls/plusls-carpet-addition
