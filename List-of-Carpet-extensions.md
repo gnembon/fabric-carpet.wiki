@@ -126,3 +126,8 @@ https://github.com/lntricate1/intricarpet
 Fabric Carpet extension that adds sync protocols, as well as some features for survival.
 
 https://github.com/plusls/plusls-carpet-addition
+
+## Subtick
+Subtick is a carpet extension which lets you step through piston block events in the middle of a tick one by one. It ensures that all tick phases and dimensions are kept in order.
+
+https://github.com/chiraagChakravarthy/SubTick
