@@ -18,6 +18,15 @@ Increases player allowed mining distance to 32 blocks
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`, `SURVIVAL`  
   
+## carpetCommandPermissionLevel
+Carpet command permission level. Can only be set via .conf file  
+* Type: `String`  
+* Default value: `ops`  
+* Required options: `ops`, `2`, `4`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * This setting can only be set by admins with op level 4  
+  
 ## carpets
 Placing carpets may issue carpet commands for non-op players  
 * Type: `boolean`  
@@ -44,13 +53,6 @@ Which is normal with decent farms and contraptions
 * Categories: `SURVIVAL`, `CLIENT`  
 * Additional notes:  
   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
-  
-## combineXPOrbs
-XP orbs combine with other into bigger orbs  
-* Type: `boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `FEATURE`  
   
 ## commandDistance
 Enables /distance command to measure in game distance between points  
