@@ -131,3 +131,8 @@ https://github.com/plusls/plusls-carpet-addition
 Subtick is a carpet extension which lets you step through piston block events in the middle of a tick one by one. It ensures that all tick phases and dimensions are kept in order.
 
 https://github.com/chiraagChakravarthy/SubTick
+
+## CarpetGamerules
+Adds all vanilla gamerules to the carpet settings
+
+https://github.com/RubixDev/CarpetGamerules
