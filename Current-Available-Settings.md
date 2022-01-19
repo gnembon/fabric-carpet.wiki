@@ -658,12 +658,14 @@ setting it to 0 - disables spawn chunks
 * Categories: `CREATIVE`  
   
 ## stackableShulkerBoxes
-Empty shulker boxes can stack to 64 when dropped on the ground  
+Empty shulker boxes can stack when thrown on the ground.  
 .. or when manipulated inside the inventories  
-* Type: `boolean`  
+* Type: `String`  
 * Default value: `false`  
-* Required options: `true`, `false`  
+* Suggested options: `false`, `true`, `16`  
 * Categories: `SURVIVAL`, `FEATURE`  
+* Additional notes:  
+  * Value must either be true, false, or a number between 2-64  
   
 ## structureBlockIgnored
 Changes the block ignored by the Structure Block  
