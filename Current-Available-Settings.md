@@ -774,5 +774,6 @@ Players absorb XP instantly, without delay
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`  
   
+Deprecated Loom APIs were used in this build, making it incompatible with future versions of Loom. Use Gradle warning modes to control the verbosity of the warnings.
 
 
