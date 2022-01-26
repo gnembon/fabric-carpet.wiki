@@ -15,7 +15,7 @@ See the mod showcase on [youtube](https://www.youtube.com/watch?v=Lt-ooRGpLz4) f
 
 ## Is it client only?
 
-No dummy, that's why further down the page there is a heading called '*Server* administration and carpet.conf file'
+No.
 
 ## Why it is called 'carpet mod' and how it affects carpets?
 
