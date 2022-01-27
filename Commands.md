@@ -158,7 +158,7 @@ Unsubscibes the player from the pathfinding log
 
 Logs projectiles history of positions per tick during their lifetime (at the end).
 
-### Usage: /log projectiles clear
+#### Usage: `/log projectiles clear`
 
 Unsubscibes the player from the projectiles log
 
