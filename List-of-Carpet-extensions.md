@@ -136,3 +136,8 @@ https://github.com/chiraagChakravarthy/SubTick
 Adds all vanilla gamerules to the carpet settings
 
 https://github.com/RubixDev/CarpetGamerules
+
+## Carpet Shadow
+carpet extension to fix various bugs related to shadow item stacks
+
+https://github.com/mattymatty97/carpet-shadow
