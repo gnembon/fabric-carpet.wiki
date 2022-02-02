@@ -638,6 +638,16 @@ Silverfish drop a gravel item when breaking out of a block
 * Required options: `true`, `false`  
 * Categories: `FEATURE`  
   
+## simulationDistance
+Changes the simulation distance of the server.  
+Set to 0 to not override the value in server settings.  
+* Type: `int`  
+* Default value: `0`  
+* Suggested options: `0`, `12`, `16`, `32`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 0 (use server settings) to 32  
+  
 ## smoothClientAnimations
 smooth client animations with low tps settings  
 works only in SP, and will slow down players  
