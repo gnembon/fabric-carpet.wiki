@@ -229,6 +229,14 @@ allow the player to enter blocks
 * Additional notes:  
   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
+## creativePlayersLoadChunks
+Creative players load chunks, or they don't! Just like spectators!  
+Toggling behaves exactly as if the player is in spectator mode and toggling the gamerule spectatorsGenerateChunks.  
+* Type: `boolean`  
+* Default value: `true`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`, `FEATURE`  
+  
 ## ctrlQCraftingFix
 Dropping entire stacks works also from on the crafting UI result slot  
 * Type: `boolean`  
