@@ -84,7 +84,7 @@ https://github.com/obp3ter/scarpet-os-utils
 
 
 ## Ivan Carpet Addition
-https://github.com/Ivan-YFw/Ivan-Carpet-Addition/
+https://github.com/Ivan-1F/Ivan-Carpet-Addition/
 
 
 ## totos-carpet-tweaks
