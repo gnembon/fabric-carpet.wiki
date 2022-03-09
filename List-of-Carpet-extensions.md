@@ -141,3 +141,8 @@ https://github.com/RubixDev/CarpetGamerules
 carpet extension to fix various bugs related to shadow item stacks
 
 https://github.com/mattymatty97/carpet-shadow
+
+
+## Carpet-TCTC-Addition
+https://github.com/The-Cat-Town-Craft/Carpet-TCTC-Addition
+
