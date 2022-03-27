@@ -266,7 +266,7 @@ The player drops the item they are currently holding
 
 #### Usage: `/player <name> kill`
 
-#### Usage: `/player <name> look <up | down | north | south | east | west | at <x y z>>`
+#### Usage: `/player <name> look <<pitch yaw> | up | down | north | south | east | west | at <x y z>>`
 
 The player looks in the given direction
 
