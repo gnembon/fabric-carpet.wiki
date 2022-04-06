@@ -632,6 +632,15 @@ Enables scripts optimization
 * Required options: `true`, `false`  
 * Categories: `SCARPET`  
   
+## sculkSensorRange
+Customizable sculk sensor range  
+* Type: `int`  
+* Default value: `8`  
+* Suggested options: `8`, `16`, `32`  
+* Categories: `CREATIVE`  
+* Additional notes:  
+  * You must choose a value from 1 to 1024  
+  
 ## shulkerSpawningInEndCities
 Shulkers will respawn in end cities  
 * Type: `boolean`  
