@@ -274,19 +274,6 @@ Explosions won't destroy blocks
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`, `TNT`  
   
-## extremeBehaviours
-Edge cases are as frequent as common cases, for testing only!!  
-Velocities of items from dispensers, blaze projectiles, fireworks   
-Directions of fireballs, wither skulls, fishing bobbers,   
-items dropped from blocks and inventories, llamas spit, triggered trap horses  
-Damage dealt with projectiles  
-Blaze aggro sensitivity  
-Mobs spawned follow range  
-* Type: `boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `CREATIVE`  
-  
 ## fastRedstoneDust
 Lag optimizations for redstone dust  
 by Theosib  
@@ -455,6 +442,13 @@ Glass can be broken faster with pickaxes
 * Default value: `false`  
 * Required options: `true`, `false`  
 * Categories: `SURVIVAL`  
+  
+## moreBlueSkulls
+Increases for testing purposes number of blue skulls shot by the wither  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `CREATIVE`  
   
 ## movableAmethyst
 Allows Budding Amethyst blocks to be moved  
@@ -794,6 +788,13 @@ Set to 0 to not override the value in server settings.
 * Additional notes:  
   * You must choose a value from 0 (use server settings) to 32  
   
+## xpFromExplosions
+Experience will drop from all experience barring blocks with any explosion type  
+* Type: `boolean`  
+* Default value: `false`  
+* Required options: `true`, `false`  
+* Categories: `SURVIVAL`, `FEATURE`  
+  
 ## xpNoCooldown
 Players absorb XP instantly, without delay  
 * Type: `boolean`  
@@ -801,6 +802,5 @@ Players absorb XP instantly, without delay
 * Required options: `true`, `false`  
 * Categories: `CREATIVE`  
   
-Deprecated Loom APIs were used in this build, making it incompatible with future versions of Loom. Use Gradle warning modes to control the verbosity of the warnings.
 
 
