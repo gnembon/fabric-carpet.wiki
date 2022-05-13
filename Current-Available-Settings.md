@@ -571,8 +571,7 @@ Expanded also allows growing from coral fans for sustainable farming outside of 
 * Categories: `FEATURE`  
   
 ## renewableDeepslate
-Lava and water generate deepslate and cobbled deepslate instead below Y16  
-This rule may change Y value to 0 with 1.18  
+Lava and water generate deepslate and cobbled deepslate instead below Y0  
 * Type: `boolean`  
 * Default value: `false`  
 * Required options: `true`, `false`  
