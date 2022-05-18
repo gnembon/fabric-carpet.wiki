@@ -760,15 +760,15 @@ Set to -1 for default behavior
   * Cannot be negative, except for -1  
   
 ## updateSuppressionBlock
-Placing an activator rail on top of a barrier block will update suppress when the rail turns off.  
-Entering an integer will make the update suppression block auto-reset  
-Integer entered is the delay in ticks for it to reset  
-* Type: `String`  
-* Default value: `false`  
-* Suggested options: `false`, `true`, `1`, `6`  
-* Categories: `CREATIVE`, `EXTRAS`  
+Placing an activator rail on top of a barrier block will fill the neighbor updater stack when the rail turns off.  
+The integer entered is the amount of updates that should be left in the stack  
+-1 turns it off  
+* Type: `int`  
+* Default value: `-1`  
+* Suggested options: `-1`, `0`, `10`, `50`  
+* Categories: `CREATIVE`  
 * Additional notes:  
-  * Cannot be negative, can be true, false, or # > 0  
+  * This value represents the amount of updates required before the logger logs them. Must be -1 or larger  
   
 ## updateSuppressionCrashFix
 Fixes update suppression causing server crashes.  
