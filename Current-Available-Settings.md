@@ -770,13 +770,6 @@ The integer entered is the amount of updates that should be left in the stack
 * Additional notes:  
   * This value represents the amount of updates required before the logger logs them. Must be -1 or larger  
   
-## updateSuppressionCrashFix
-Fixes update suppression causing server crashes.  
-* Type: `boolean`  
-* Default value: `false`  
-* Required options: `true`, `false`  
-* Categories: `BUGFIX`  
-  
 ## viewDistance
 Changes the view distance of the server.  
 Set to 0 to not override the value in server settings.  
