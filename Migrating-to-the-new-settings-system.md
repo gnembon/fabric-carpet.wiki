@@ -56,12 +56,12 @@ your newly created language file is as simple as the following (feel free to use
 
 ```java
 public Map<String, String> canHasTranslations(String lang) {
-    String jsonData;
     InputStream langFile = ExtensionClass.class.getClassLoader().getResourceAsStream("assets/yourModId/lang/%s.json".formatted(lang));
     if (langFile == null) {
         // we don't have that language
         return Collections.emptyMap();
     }
+    String jsonData;
     try {
         jsonData = IOUtils.toString(langFile, StandardCharsets.UTF_8);
     } catch (IOException e) {
