@@ -48,6 +48,43 @@ Here's a small example of the contents it should have. If you're not adding your
 }
 ```
 
+You have to do that for every rule you have. Too many rules? Don't worry, while updating Carpet Extra I made a small piece
+of code to generate a language file from your existing rules, with pretty comments, formatting and spacing. All you need is
+to have updated your dependency on Carpet, and then place the following code at some point after you've registered your rules
+to the `SettingsManager`. Change the condition in the filter to something that only matches your rules, and start the game.
+Note that some special cases may not be handled correctly and it'll add a comma at the end, but it should work for at least
+most of your rules.
+
+```java
+Path languagePath = Path.of("en_us.json");
+try (var out = new PrintStream(Files.newOutputStream(languagePath), true, StandardCharsets.UTF_8)) {
+    out.print('{');
+    CarpetServer.settingsManager.getRules().stream().filter(r -> r.categories().contains(CarpetExtraSettings.EXTRA))
+    .sorted().forEach(pr -> {
+        out.println();
+        out.println("  // " + pr.name);
+        if (!pr.description.isBlank()) {
+            out.print("""
+                  "%s": "%s",
+                """.formatted(TranslationKeys.RULE_DESC_PATTERN.formatted("carpet", pr.name), pr.description.replace("\"", "\\\"")));
+        }
+        if (!pr.extraInfo.isEmpty()) {
+            out.println();
+            int i = 0;
+            for (String info : pr.extraInfo) {
+                out.print("""
+                      "%s": "%s",
+                    """.formatted(TranslationKeys.RULE_EXTRA_PREFIX_PATTERN.formatted("carpet", pr.name) + i, info));
+                i++;
+            }
+        }
+    });
+    out.println('}');
+} catch (IOException e) {
+    throw new UncheckedIOException(e);
+}
+```
+
 ### Register your language file
 
 Once you have the file you'll need to provide its contents to the translations system. Currently you do that by returning
