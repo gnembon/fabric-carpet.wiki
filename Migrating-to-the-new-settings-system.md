@@ -118,6 +118,8 @@ While it hasn't affected most extensions, subtle changes have broken binary (or 
 The last reason is that it wasn't really extensible. As an extension you just had this block that's defined in code, without any specific contract as to
 what will the method or field be doing, that you can't alter, and also you can only add rules from scanning fields in a class.
 
+There's also the thing that the system wasn't really made for translations. There's a translation system in Carpet, but translations in Carpet aren't really that good. It's difficult to make a translation system when all messages are hardcoded directly in places like the annotations, and it just leads to code and data duplication, and to a bit of a mess. Work an upgrade to that system has started recently, and it's looking better, and one thing for sure was that rule info was going to be moved to the translation system. This makes it a perfect opportunity to apply the bulk of the changes and not just deprecate parts now, a few others in a while and so on.
+
 This refactor resolves all three of them while keeping full binary compatibility with the old system (for now). The first one's solution is obvious, and
 the second and third are done via the introduction of the `CarpetRule` interface.
 
