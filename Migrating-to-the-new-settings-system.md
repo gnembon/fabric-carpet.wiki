@@ -9,7 +9,7 @@ This is not yet in any released Carpet versions, but there's ways to test your e
 
 You have the diff and the status in [#1330](https://github.com/gnembon/fabric-carpet/pull/1330), and the full sources for those artifacts [in this branch](https://github.com/altrisi/fabric-carpet/tree/settings-overhaul-2).
 
-You can use the artifacts from the pull request via JitPack, check the instructions here: https://jitpack.io/#altrisi/fabric-carpet/settings-overhaul-2-SNAPSHOT.
+You can use the artifacts from the pull request via JitPack, check the instructions here: https://jitpack.io/#altrisi/fabric-carpet/settings-overhaul-2-SNAPSHOT, replacing `implementation` with `modImplementation`.
 Keep in mind that those are still subject to change (though changes are mostly finalized), and are not a stable source of artifacts!
 Don't build your mod's releases against them!
 
