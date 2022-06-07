@@ -44,7 +44,7 @@ With stick_to_all: it will stick even if not visually connected
 * Categories: `EXPERIMENTAL`, `FEATURE`  
   
 ## cleanLogs
-Removes abnoxious messages from the logs  
+Removes obnoxious messages from the logs  
 Doesn't display 'Maximum sound pool size 247 reached'  
 Which is normal with decent farms and contraptions  
 * Type: `boolean`  
