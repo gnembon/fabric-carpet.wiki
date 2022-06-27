@@ -1,16 +1,14 @@
 This is a guide for extension developers to easily migrate from the old settings system to the new one.
 If you're just a player or server owner, you shouldn't need to care about this.
 
-**THIS IS NOT YET IN RELEASED VERSIONS, ONLY COMING IN THE VERY NEAR FUTURE**
+**THIS IS NOT YET IN RELEASED VERSIONS, BUT COMING IN THE NEXT VERSION**
 
 ## How to test it already?
 
 This is not yet in any released Carpet versions, but there's ways to test your extension against the changes and start upgrading.
 
-You have the diff and the status in [#1330](https://github.com/gnembon/fabric-carpet/pull/1330), and the full sources for those artifacts [in this branch](https://github.com/altrisi/fabric-carpet/tree/settings-overhaul-2).
-
-You can use the artifacts from the pull request via JitPack, check the instructions here: https://jitpack.io/#altrisi/fabric-carpet/settings-overhaul-2-SNAPSHOT, replacing `implementation` with `modImplementation`.
-Keep in mind that those are still subject to change (though changes are mostly finalized), and are not a stable source of artifacts!
+You can use the artifacts from the `master` branch via JitPack, check the instructions here: https://jitpack.io/#gnembon/fabric-carpet/0a972d6c56, replacing `implementation` with `modImplementation`.
+The changes in there should be finalized, but until released they're still subject to change, and most importantly that is not a stable source of artifacts!
 Don't build your mod's releases against them!
 
 ## Do I need to do it just now?
