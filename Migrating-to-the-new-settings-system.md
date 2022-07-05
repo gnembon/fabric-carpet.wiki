@@ -1,16 +1,6 @@
 This is a guide for extension developers to easily migrate from the old settings system to the new one.
 If you're just a player or server owner, you shouldn't need to care about this.
 
-**THIS IS NOT YET IN RELEASED VERSIONS, BUT COMING IN THE NEXT VERSION**
-
-## How to test it already?
-
-This is not yet in any released Carpet versions, but there's ways to test your extension against the changes and start upgrading.
-
-You can use the artifacts from the `master` branch via JitPack, check the instructions here: https://jitpack.io/#gnembon/fabric-carpet/0a972d6c56, replacing `implementation` with `modImplementation`.
-The changes in there should be finalized, but until released they're still subject to change, and most importantly that is not a stable source of artifacts!
-Don't build your mod's releases against them!
-
 ## Do I need to do it just now?
 No, you have a bit of time, don't worry. The old system is likely to stay for the rest of the 1.19 release cycle, you'll just get warnings about it in the logs. Note that the old system _is_ going to be removed though, so don't hold upgrading for too long!
 
