@@ -12,7 +12,7 @@ You'll need a file called `en_us.json` inside your `resources/[modid]/lang` fold
 
 Here's a small example of the contents it should have. If you're not adding your rules to `CarpetServer.settingsManager`, replace "carpet" with your manager's identifier.
 
-```json
+```json5
 {
   // Rule description
   // Follows the format "carpet.rule.<rule name>.desc"
