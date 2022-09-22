@@ -27,10 +27,10 @@ https://github.com/skyrising/skyblock/releases/tag/v1.1-fc (1.15.x)
 https://github.com/skyrising/skyblock/releases/tag/v1.0-fc (1.14.4)
 
 
-## skyblock fork
-Minecraft mod for empty world generation and new ways to get certain items. Fork of the mod above.
+## CarpetSkyAdditions
+A continuation of the Skyblock mod above, with extra features such as skyblock being a world type, advancements and new ways to make items renewable.
 
-https://github.com/jsorrell/skyblock
+https://github.com/jsorrell/CarpetSkyAdditions
 
 
 ## Carpet-TIS-Addition
