@@ -146,3 +146,7 @@ https://github.com/mattymatty97/carpet-shadow
 ## Carpet-TCTC-Addition
 https://github.com/The-Cat-Town-Craft/Carpet-TCTC-Addition
 
+##Anvil crush
+additonal carpet rules
+https://gitlab.com/Ma_124/mc-anvil-crush/
+
