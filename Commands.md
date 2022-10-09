@@ -304,16 +304,24 @@ Note: mobs display data in the Custom Mob Name area above a mob's head. Enabling
 
 #### Usage: `/track villager breeding`
 
-Villagers display: 1) Whether they have a bed, 2) amount of food in their inventory, 3) breeding cooldown.
+Villagers display:
+* Whether they have a bed
+* Amount of food in their inventory
+* Breeding cooldown.
 
 Interact the villager with the following items while this command is enabled to display additional information: 
-Emerald: Green particles will path to the villager's claimed bed. 
-Rotten Flesh: Clears out the villager's food supply.
-Bed: Will mark all beds the villager can recognize as either Free (white particles), Occupied (green particles), or Inaccessible (barrier symbol). 
+* Emerald: Green particles will path to the villager's claimed bed. 
+* Rotten Flesh: Clears out the villager's food supply.
+* Bed: Will mark all beds the villager can recognize as either Free (white particles), Occupied (green particles), or Inaccessible (barrier symbol). 
 
 #### Usage: `/track villager iron_golem_spawning`
 
-Villagers display: 1) Recently Slept status, 2) Recently Worked status, 3) Panic status, 4) Iron Golem Spawning cooldown. They will also display a barrier symbol each time they make an iron golem spawn attempt. 
+Villagers display: 
+* Recently Slept status 
+* Recently Worked status
+* Panic status
+* Iron Golem Spawning cooldown. 
+* A barrier symbol each time they make an iron golem spawn attempt. 
 
 _TODO: /counter, /profile, /script, Finish /player_
 
