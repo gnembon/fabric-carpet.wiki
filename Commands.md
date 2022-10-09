@@ -296,8 +296,26 @@ The player swaps the items in their main and off hands
 
 #### Usage: `/player <name> turn`
 
+## Track
 
-_TODO: /counter, /profile, /script, /track? Finish /player_
+Display information about the hidden state of entities.
+
+Note: mobs display data in the Custom Mob Name area above a mob's head. Enabling this command will overwrite the custom name of any affected mobs. 
+
+#### Usage: `/track villager breeding`
+
+Villagers display: 1) Whether they have a bed, 2) amount of food in their inventory, 3) breeding cooldown.
+
+Interact the villager with the following items while this command is enabled to display additional information: 
+Emerald: Green particles will path to the villager's claimed bed. 
+Rotten Flesh: Clears out the villager's food supply.
+Bed: Will mark all beds the villager can recognize as either Free (white particles), Occupied (green particles), or Inaccessible (barrier symbol). 
+
+#### Usage: `/track villager iron_golem_spawning`
+
+Villagers display: 1) Recently Slept status, 2) Recently Worked status, 3) Panic status, 4) Iron Golem Spawning cooldown. They will also display a barrier symbol each time they make an iron golem spawn attempt. 
+
+_TODO: /counter, /profile, /script, Finish /player_
 
 # Carpet extra
 _TODO: Discuss whether this should stay here or be moved there_
