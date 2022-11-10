@@ -384,7 +384,7 @@ Spawning requires much less CPU and Memory
 Sets the language for Carpet  
 * Type: `String`  
 * Default value: `en_us`  
-* Allowed options: `en_us`, `zh_cn`, `zh_tw`  
+* Allowed options: `en_us`, `pt_br`, `zh_cn`, `zh_tw`  
 * Categories: `FEATURE`  
   
 ## leadFix
