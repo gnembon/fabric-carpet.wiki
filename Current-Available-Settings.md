@@ -285,7 +285,7 @@ so behaviour of locational vanilla contraptions is not guaranteed
 * Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
 ## fillLimit
-Customizable fill/clone volume limit  
+Customizable fill/fillbiome/clone volume limit  
 * Type: `Integer`  
 * Default value: `32768`  
 * Suggested options: `32768`, `250000`, `1000000`  
