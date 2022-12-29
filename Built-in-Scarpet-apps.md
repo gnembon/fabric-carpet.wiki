@@ -1,5 +1,3 @@
-# Built in scarpet scripts
-
 ## For use in game:
 
 ### AI Tracker app (`ai_tracker.sc`)
