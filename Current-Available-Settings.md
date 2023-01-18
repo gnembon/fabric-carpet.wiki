@@ -285,7 +285,8 @@ so behaviour of locational vanilla contraptions is not guaranteed
 * Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
 ## fillLimit
-Customizable fill/fillbiome/clone volume limit  
+[Deprecated] Customizable fill/fillbiome/clone volume limit  
+Use vanilla gamerule instead. This setting will be removed in 1.20.0  
 * Type: `Integer`  
 * Default value: `32768`  
 * Suggested options: `32768`, `250000`, `1000000`  
@@ -299,13 +300,6 @@ fill/clone/setblock and structure blocks cause block updates
 * Default value: `true`  
 * Allowed options: `true`, `false`  
 * Categories: `CREATIVE`  
-  
-## flatWorldStructureSpawning
-Allows structure mobs to spawn in flat worlds  
-* Type: `Boolean`  
-* Default value: `false`  
-* Allowed options: `true`, `false`  
-* Categories: `EXPERIMENTAL`, `CREATIVE`  
   
 ## flippinCactus
 Players can flip and rotate blocks when holding cactus  
