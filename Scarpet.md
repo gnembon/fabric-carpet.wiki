@@ -36,6 +36,8 @@ Scarpet currently has support for the following editors:
 
 * [Atom](https://github.com/replaceitem/scarpet-language-atom) (by replaceitem): Installation instructions are in Readme
 
+* [SublimeText](https://github.com/lucifiel1618/SublimeScarpetSyntax) (by lucifiel1618): Obtain via built-in package management as described in the README file
+
 ## Documentation and Examples
 
 [Scarpet API docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/Documentation.md)
