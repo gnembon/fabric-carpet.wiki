@@ -38,7 +38,7 @@ Placing carpets may issue carpet commands for non-op players
 Chains will stick to each other on the long ends  
 and will stick to other blocks that connect to them directly.  
 With stick_to_all: it will stick even if not visually connected  
-* Type: `String`  
+* Type: `ChainStoneMode`  
 * Default value: `false`  
 * Allowed options: `true`, `false`, `stick_to_all`  
 * Categories: `EXPERIMENTAL`, `FEATURE`  
@@ -381,14 +381,6 @@ Sets the language for Carpet
 * Allowed options: `en_us`, `pt_br`, `zh_cn`, `zh_tw`  
 * Categories: `FEATURE`  
   
-## leadFix
-Fixes leads breaking/becoming invisible in unloaded chunks  
-You may still get visibly broken leash links on the client side, but server side the link is still there.  
-* Type: `Boolean`  
-* Default value: `false`  
-* Allowed options: `true`, `false`  
-* Categories: `BUGFIX`  
-  
 ## lightEngineMaxBatchSize
 Changes maximum light tasks batch size  
 Allows for a higher light suppression tolerance  
@@ -727,6 +719,16 @@ Gbhs sgnf sadsgras fhskdpri!!!
 * Default value: `false`  
 * Allowed options: `true`, `false`  
 * Categories: `EXPERIMENTAL`  
+  
+## thickFungusGrowth
+Allows to grow nether fungi with 3x3 base with bonemeal  
+Setting to 'all' will make all nether fungi grow into 3x3 trees  
+Setting to 'random' will make 6% of all nether fungi grow into 3x3 trees  
+(this being consistent with worldgen)  
+* Type: `FungusFixMode`  
+* Default value: `false`  
+* Allowed options: `false`, `random`, `all`  
+* Categories: `SURVIVAL`, `FEATURE`  
   
 ## tntDoNotUpdate
 TNT doesn't update when placed against a power source  
