@@ -525,10 +525,10 @@ Customizable piston push limit
   * You must choose a value from 1 to 1024  
   
 ## quasiConnectivity
-Pistons, droppers and dispensers react if block above them is powered  
-* Type: `Boolean`  
-* Default value: `true`  
-* Allowed options: `true`, `false`  
+Pistons, droppers, and dispensers check for power to the block(s) above them.  
+Defines the range at which pistons, droppers, and dispensers check for 'quasi power'.  
+* Type: `Integer`  
+* Default value: `1`  
 * Categories: `CREATIVE`  
   
 ## railPowerLimit
@@ -729,6 +729,14 @@ Setting to 'random' will make 6% of all nether fungi grow into 3x3 trees
 * Default value: `false`  
 * Allowed options: `false`, `random`, `all`  
 * Categories: `SURVIVAL`, `FEATURE`  
+  
+## tickSyncedWorldBorders
+Makes world borders move based on in game time instead of real time  
+This has the effect that when the tick rate changes the world border speed also changes proportional to it  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `FEATURE`  
   
 ## tntDoNotUpdate
 TNT doesn't update when placed against a power source  
