@@ -292,7 +292,7 @@ Use vanilla gamerule instead. This setting will be removed in 1.20.0
 * Suggested options: `32768`, `250000`, `1000000`  
 * Categories: `CREATIVE`  
 * Additional notes:  
-  * You must choose a value from 1 to 20M  
+  * The value of this rule will be migrated to the gamerule  
   
 ## fillUpdates
 fill/clone/setblock and structure blocks cause block updates  
