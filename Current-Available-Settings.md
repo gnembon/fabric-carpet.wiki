@@ -725,7 +725,7 @@ Allows to grow nether fungi with 3x3 base with bonemeal
 Setting to 'all' will make all nether fungi grow into 3x3 trees  
 Setting to 'random' will make 6% of all nether fungi grow into 3x3 trees  
 (this being consistent with worldgen)  
-* Type: `FungusFixMode`  
+* Type: `FungusGrowthMode`  
 * Default value: `false`  
 * Allowed options: `false`, `random`, `all`  
 * Categories: `SURVIVAL`, `FEATURE`  
