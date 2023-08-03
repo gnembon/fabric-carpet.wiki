@@ -1,4 +1,13 @@
 # Carpet Mod Settings
+## allowListingFakePlayers
+Allows listing fake players on the multiplayer screen  
+* Type: `Boolean`  
+* Default value: `false`  
+* Allowed options: `true`, `false`  
+* Categories: `COMMAND`  
+* Additional notes:  
+  * It has an accompanying command  
+  
 ## allowSpawningOfflinePlayers
 Spawn offline players in online mode if online-mode player with specified name does not exist  
 * Type: `Boolean`  
@@ -378,17 +387,8 @@ Spawning requires much less CPU and Memory
 Sets the language for Carpet  
 * Type: `String`  
 * Default value: `en_us`  
-* Allowed options: `en_us`, `pt_br`, `zh_cn`, `zh_tw`  
+* Allowed options: `en_us`, `fr_fr`, `pt_br`, `zh_cn`, `zh_tw`  
 * Categories: `FEATURE`  
-  
-## lightEngineMaxBatchSize
-Changes maximum light tasks batch size  
-Allows for a higher light suppression tolerance  
-setting it to 5 - Default limit defined by the game  
-* Type: `Integer`  
-* Default value: `5`  
-* Suggested options: `5`, `50`, `100`, `200`  
-* Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
 ## lightningKillsDropsFix
 Lightning kills the items that drop when lightning kills an entity  
