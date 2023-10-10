@@ -151,3 +151,6 @@ Additonal carpet rules
 
 https://gitlab.com/Ma_124/mc-anvil-crush/
 
+##Rober-Carpet
+A carpet extension made by Rob3r8 with a few rules
+https://github.com/RLLD576/Rober-Carpet
