@@ -293,16 +293,6 @@ so behaviour of locational vanilla contraptions is not guaranteed
 * Allowed options: `true`, `false`  
 * Categories: `EXPERIMENTAL`, `OPTIMIZATION`  
   
-## fillLimit
-[Deprecated] Customizable fill/fillbiome/clone volume limit  
-Use vanilla gamerule instead. This setting will be removed in 1.20.0  
-* Type: `Integer`  
-* Default value: `32768`  
-* Suggested options: `32768`, `250000`, `1000000`  
-* Categories: `CREATIVE`  
-* Additional notes:  
-  * The value of this rule will be migrated to the gamerule  
-  
 ## fillUpdates
 fill/clone/setblock and structure blocks cause block updates  
 * Type: `Boolean`  
@@ -630,7 +620,7 @@ Set to 0 to not override the value in server settings.
 smooth client animations with low tps settings  
 works only in SP, and will slow down players  
 * Type: `Boolean`  
-* Default value: `false`  
+* Default value: `true`  
 * Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `SURVIVAL`, `CLIENT`  
 * Additional notes:  
