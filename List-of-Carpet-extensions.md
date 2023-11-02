@@ -155,3 +155,8 @@ https://gitlab.com/Ma_124/mc-anvil-crush/
 A carpet extension made by Rob3r8 with a few rules
 
 https://github.com/RLLD576/Rober-Carpet
+
+## Doormat
+Fabric carpet extension adding new ways to farm resources and tinker with redstone behavior, among other things
+
+https://github.com/axialeaa/DoormatCarpetExtension
