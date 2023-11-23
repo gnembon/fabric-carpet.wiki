@@ -160,3 +160,9 @@ https://github.com/RLLD576/Rober-Carpet
 Fabric carpet extension adding new ways to farm resources and tinker with redstone behavior, among other things
 
 https://github.com/axialeaa/DoormatCarpetExtension
+
+## Carpet AMS Addition
+A fabric-carpet extension mod. It offers some interesting and useful features.<br>
+
+GitHub: https://github.com/Minecraft-AMS/Carpet-AMS-Addition<br>
+WebSite:  https://minecraft-ams.github.io/carpetamsaddition/
