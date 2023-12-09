@@ -167,3 +167,8 @@ A fabric-carpet extension mod. It offers some interesting and useful features.<b
 GitHub: https://github.com/Minecraft-AMS/Carpet-AMS-Addition<br>
 
 WebSite:  https://minecraft-ams.github.io/carpetamsaddition/
+
+## OptCarpetAddition
+An extension mod of fabric-carpet. The goal is to add some functions that do not greatly change the original game mechanism but optimize the player experience.
+
+GitHub: https://github.com/OptiJava/OptCarpetAddition
