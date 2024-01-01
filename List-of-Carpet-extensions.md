@@ -172,3 +172,16 @@ WebSite:  https://minecraft-ams.github.io/carpetamsaddition/
 An extension mod of fabric-carpet. The goal is to add some functions that do not greatly change the original game mechanism but optimize the player experience.
 
 GitHub: https://github.com/OptiJava/OptCarpetAddition
+
+## CrystalCarpetAddition
+Fabric Carpet extension
+
+- Add MagicBox
+
+Cast Suppressor can be used at 1.20.2+
+
+- Fix EnderPearlChunkLoading
+
+Same as the title
+
+https://github.com/Crystal0404/CrystalCarpetAddition
