@@ -626,15 +626,6 @@ works only in SP, and will slow down players
 * Additional notes:  
   * Its a client command so can be issued and potentially be effective when connecting to non-carpet/vanilla servers. In these situations (on vanilla servers) it will only affect the executing player, so each player needs to type it separately for the desired effect  
   
-## spawnChunksSize
-Changes size of spawn chunks  
-Defines new radius  
-setting it to 0 - disables spawn chunks  
-* Type: `Integer`  
-* Default value: `11`  
-* Suggested options: `0`, `11`  
-* Categories: `CREATIVE`  
-  
 ## stackableShulkerBoxes
 Empty shulker boxes can stack when thrown on the ground.  
 .. or when manipulated inside the inventories  
