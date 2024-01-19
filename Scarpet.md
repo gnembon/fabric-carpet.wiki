@@ -38,6 +38,8 @@ Scarpet currently has support for the following editors:
 
 * [SublimeText](https://github.com/lucifiel1618/SublimeScarpetSyntax) (by lucifiel1618): Obtain via built-in package management as described in the README file
 
+* [Kate](https://github.com/FedericoCarboni/kate-scarpet#readme) (by Federico Carboni): [Installation instructions](https://github.com/FedericoCarboni/kate-scarpet#installation) are in the readme
+
 ## Documentation and Examples
 
 [Scarpet API docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/Documentation.md)
