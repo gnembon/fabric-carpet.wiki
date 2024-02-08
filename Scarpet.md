@@ -40,6 +40,9 @@ Scarpet currently has support for the following editors:
 
 * [Kate](https://github.com/FedericoCarboni/kate-scarpet#readme) (by Federico Carboni): [Installation instructions](https://github.com/FedericoCarboni/kate-scarpet#installation) are in the readme
 
+* [Scarpet Language Server](https://github.com/FedericoCarboni/scarpet-ls#readme) — advanced language features like autocomplete and refactor for
+[any editor with support for language servers](https://langserver.org/#implementations-client)
+
 ## Documentation and Examples
 
 [Scarpet API docs](https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/Documentation.md)
