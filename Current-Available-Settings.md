@@ -377,7 +377,7 @@ Spawning requires much less CPU and Memory
 Sets the language for Carpet  
 * Type: `String`  
 * Default value: `en_us`  
-* Allowed options: `en_us`, `fr_fr`, `pt_br`, `zh_cn`, `zh_tw`  
+* Allowed options: `en_us`, `fr_fr`, `es_ar`, `pt_br`, `zh_cn`, `zh_tw`  
 * Categories: `FEATURE`  
   
 ## lightningKillsDropsFix
