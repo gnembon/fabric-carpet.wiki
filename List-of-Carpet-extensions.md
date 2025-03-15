@@ -184,3 +184,10 @@ Fabric Carpet extension
   Same as the title
 
 https://github.com/Crystal0404/CrystalCarpetAddition
+
+## Carpet-Ayaka-Addition
+A fabric-carpet extension designed for AyakaCraft server
+
+Adds some commands and a few features
+
+https://github.com/AyakaCraft/Carpet-Ayaka-Addition
