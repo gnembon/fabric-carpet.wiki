@@ -191,3 +191,11 @@ A fabric-carpet extension designed for AyakaCraft server
 Adds some commands and a few features
 
 https://github.com/AyakaCraft/Carpet-Ayaka-Addition
+
+## YetAnotherCarpetAddition
+
+A carpet extension that adds a CarpetRulesGUI ,
+
+and some commands and a lot of features.
+
+https://github.com/hotpad100c/yetanothercarpetaddition
