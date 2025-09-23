@@ -199,3 +199,9 @@ A carpet extension that adds a CarpetRulesGUI ,
 and some commands and a lot of features.
 
 https://github.com/hotpad100c/yetanothercarpetaddition
+
+## Carpet Aji Addition
+
+Added some rules for carpet extension
+
+https://github.com/aji110905/Carpet-Aji-Addition
