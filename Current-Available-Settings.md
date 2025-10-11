@@ -455,6 +455,8 @@ Required permission level for /perf command
 * Default value: `4`  
 * Allowed options: `2`, `4`  
 * Categories: `CREATIVE`  
+* Additional notes:  
+  * You must have the permission level you are trying to set  
   
 ## persistentParrots
 Parrots don't get of your shoulders until you receive proper damage  
