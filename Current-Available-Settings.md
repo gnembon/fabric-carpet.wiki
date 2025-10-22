@@ -695,14 +695,6 @@ Setting to 'random' will make 6% of all nether fungi grow into 3x3 trees
 * Allowed options: `false`, `random`, `all`  
 * Categories: `SURVIVAL`, `FEATURE`  
   
-## tickSyncedWorldBorders
-Makes world borders move based on in game time instead of real time  
-This has the effect that when the tick rate changes the world border speed also changes proportional to it  
-* Type: `Boolean`  
-* Default value: `false`  
-* Allowed options: `true`, `false`  
-* Categories: `FEATURE`  
-  
 ## tntDoNotUpdate
 TNT doesn't update when placed against a power source  
 * Type: `Boolean`  
