@@ -246,13 +246,6 @@ Toggling behaves exactly as if the player is in spectator mode and toggling the 
 * Allowed options: `true`, `false`  
 * Categories: `CREATIVE`, `FEATURE`  
   
-## ctrlQCraftingFix
-Dropping entire stacks works also from on the crafting UI result slot  
-* Type: `Boolean`  
-* Default value: `false`  
-* Allowed options: `true`, `false`  
-* Categories: `BUGFIX`, `SURVIVAL`  
-  
 ## customMOTD
 Sets a different motd message on client trying to connect to the server  
 use '_' to use the startup setting from server.properties  
