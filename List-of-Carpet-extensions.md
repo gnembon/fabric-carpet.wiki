@@ -186,6 +186,7 @@ Fabric Carpet extension
 https://github.com/Crystal0404/CrystalCarpetAddition
 
 ## Carpet-Ayaka-Addition
+
 A fabric-carpet extension designed for AyakaCraft server
 
 Adds some commands and a few features
@@ -205,3 +206,9 @@ https://github.com/hotpad100c/yetanothercarpetaddition
 Added some rules for carpet extension
 
 https://github.com/aji110905/Carpet-Aji-Addition
+
+## Carpet Igny Addition
+
+A Carpet Mod extension for IGNY Server that contains some useful or useless functions and some functions that I want but are not included
+
+https://github.com/liuyuexiaoyu1/Carpet-Igny-Addition
