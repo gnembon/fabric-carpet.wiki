@@ -216,3 +216,9 @@ https://aji110905.github.io/Carpet-Aji-Addition-Web(Web)
 A Carpet Mod extension for IGNY Server that contains some useful or useless functions and some functions that I want but are not included
 
 https://github.com/liuyuexiaoyu1/Carpet-Igny-Addition
+
+## Carpet LMS Addition
+
+A Carpet Mod extension for LMS Server that contains some fantastic or amazing rules
+
+https://github.com/Citrus-Union/Carpet-LMS-Addition
