@@ -205,11 +205,9 @@ https://github.com/hotpad100c/yetanothercarpetaddition
 
 Added some rules for carpet extension
 
-https://github.com/aji110905/Carpet-Aji-Addition(1.21.x)
+https://github.com/aji110905/Carpet-Aji-Addition
 
-https://github.com/aji110905/Carpet-Aji-Addition-26.1(26.1+)
-
-https://aji110905.github.io/Carpet-Aji-Addition-Web(Web)
+https://aji110905.github.io/Carpet-Aji-Addition-Web
 
 ## Carpet Igny Addition
 
