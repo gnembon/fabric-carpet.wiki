@@ -220,3 +220,9 @@ https://github.com/liuyuexiaoyu1/Carpet-Igny-Addition
 A Carpet Mod extension for LMS Server that contains some fantastic or amazing rules
 
 https://github.com/Citrus-Union/Carpet-LMS-Addition
+
+## Carpet Chspif Addition
+
+A Carpet extension mod developed by Chspif server
+
+https://github.com/Chspif/Carpet-Chspif-Addition
