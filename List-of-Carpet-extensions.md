@@ -226,3 +226,9 @@ https://github.com/Citrus-Union/Carpet-LMS-Addition
 A Carpet extension mod developed by Chspif server
 
 https://github.com/Chspif/Carpet-Chspif-Addition
+
+## Antideath Carpet addition
+
+A carpet extension provide optimizations, hardware-loggers and some interesting rules
+
+https://github.com/jfglzs/Antideath-Carpet-addition
