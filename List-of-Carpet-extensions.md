@@ -203,11 +203,9 @@ https://github.com/hotpad100c/yetanothercarpetaddition
 
 ## Carpet Aji Addition
 
-Added some rules for carpet extension
+Featuring plenty of practical game rules to enrich your Minecraft gameplay experience.
 
 https://github.com/aji110905/Carpet-Aji-Addition
-
-https://aji110905.github.io/Carpet-Aji-Addition-Web
 
 ## Carpet Igny Addition
 
