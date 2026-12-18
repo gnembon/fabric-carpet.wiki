@@ -230,3 +230,9 @@ https://github.com/Chspif/Carpet-Chspif-Addition
 A carpet extension provide optimizations, hardware-loggers and some interesting rules
 
 https://github.com/jfglzs/Antideath-Carpet-addition
+
+## Carpet Ice Addition
+
+A Carpet extension mod with practical tweaks and fixes.
+
+https://github.com/Ice2974/Carpet-Ice-Addition
